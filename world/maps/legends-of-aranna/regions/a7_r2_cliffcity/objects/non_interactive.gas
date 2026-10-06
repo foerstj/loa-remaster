@@ -3382,7 +3382,7 @@
 	  p position = -2.8482,-0.0796051,2.53156,0xf5e451da;
 	}
 }
-[t:grass_sea_02,n:0x06200049]
+[t:seaweed_glb_03,n:0x06200014]
 {
 	[aspect]
 	{
@@ -3390,59 +3390,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,-0.573577,0,-0.819152;
-	  p position = -3.2433,-0.0984344,3.88733,0x3a02c232;
+	  q orientation = 0,0.961262,0,-0.275637;
+	  p position = -2.69027,-13.1673,-53.3852,0xc75cd270;
 	}
 }
-[t:grass_sea_04,n:0x06200029]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.688354,0,-0.725375;
-	  p position = -11.913,-13.2,-31.9673,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x0620002a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.798635,0,-0.601815;
-	  p position = -13.6068,-13.7562,-37.389,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x0620002b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.182236,0,0.983255;
-	  p position = -1.01848,-13.6847,-36.6489,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x0620002c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0697565,0,0.997564;
-	  p position = -2.91945,-13.4255,-33.4937,0x96e7651a;
-	}
-}
-[t:grass_sea_02,n:0x0620002e]
+[t:grass_sea_02,n:0x0620005e]
 {
 	[aspect]
 	{
@@ -3451,106 +3403,10 @@
 	[placement]
 	{
 	  q orientation = 0,0.669131,0,0.743145;
-	  p position = -0.0672874,-13.6022,-35.3776,0x96e7651a;
+	  p position = -4.36632,-13.2721,-57.3994,0xc75cd270;
 	}
 }
-[t:grass_sea_02,n:0x06200048]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.366501,0,0.930418;
-	  p position = -18.9294,-13.25,-50.6776,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x06200211]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.861629,0,-0.507539;
-	  p position = -11.2349,-13.312,-46.607,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x06200215]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.819152,0,-0.573577;
-	  p position = -15.4021,-13.7161,-36.2587,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x06200216]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.267238,0,0.96363;
-	  p position = -2.81769,-13.75,-38.7236,0x96e7651a;
-	}
-}
-[t:grass_sea_04,n:0x06200217]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.507538,0,-0.861629;
-	  p position = -7.83057,-13.75,-38.3409,0x96e7651a;
-	}
-}
-[t:seaweed_glb_03,n:0x0620000e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.622515,0,0.782608;
-	  p position = 3.70606,-13.25,-55.9793,0xd3434419;
-	}
-}
-[t:grass_sea_01,n:0x06200022]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.461748,0,-0.887011;
-	  p position = -11.5182,-13.2353,-32.885,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x06200026]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.62932,0,-0.777146;
-	  p position = 1.40523,-13.2,-31.86,0xd3434419;
-	}
-}
-[t:grass_sea_02,n:0x06200047]
+[t:grass_sea_03,n:0x06200222]
 {
 	[aspect]
 	{
@@ -3559,442 +3415,10 @@
 	[placement]
 	{
 	  q orientation = 0,0.936672,0,-0.350208;
-	  p position = -8.50665,-13.2294,-48.8047,0xd3434419;
+	  p position = -4.29725,-0.156734,-2.5245,0xcda3328b;
 	}
 }
-[t:aloe_des_01,n:0x06200166]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.422618,0,0.906308;
-	  p position = -19.7095,-13.3152,-33.911,0xd3434419;
-	}
-}
-[t:aloe_des_01,n:0x06200167]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.978148,0,0.207912;
-	  p position = -16.2703,-13.5957,-34.9129,0xd3434419;
-	}
-}
-[t:aloe_des_01,n:0x06200168]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.636078,0,0.771625;
-	  p position = -19.7712,-13.6142,-35.1069,0xd3434419;
-	}
-}
-[t:grass_sea_01,n:0x06200207]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.771624,0,-0.636078;
-	  p position = -2.86021,-13.379,-40.3415,0xd3434419;
-	}
-}
-[t:grass_sea_01,n:0x06200208]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.923879,0,-0.382684;
-	  p position = -13.8859,-13.3803,-40.9337,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x06200209]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.688354,0,-0.725375;
-	  p position = -8.83913,-13.4546,-39.9664,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x0620020a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.5373,0,0.843391;
-	  p position = 1.83998,-13.286,-43.0894,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x0620020d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.993572,0,0.113203;
-	  p position = -11.0695,-13.2363,-59.1558,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x06200212]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.636078,0,-0.771625;
-	  p position = -17.7891,-13.75,-38.0389,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x06200213]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.669131,0,0.743145;
-	  p position = -8.29467,-13.75,-35.741,0xd3434419;
-	}
-}
-[t:grass_sea_04,n:0x06200214]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.461748,0,-0.887011;
-	  p position = 1.90039,-13.7425,-36.5558,0xd3434419;
-	}
-}
-[t:seaweed_glb_03,n:0x0620000f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.636078,0,0.771625;
-	  p position = -12.3804,-13.1815,-52.9524,0x6fabfbe5;
-	}
-}
-[t:grass_sea_02,n:0x0620002d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.968148,0,0.25038;
-	  p position = -12.2533,-13.2779,-33.556,0x6fabfbe5;
-	}
-}
-[t:grass_sea_02,n:0x0620002f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.782608,0,0.622515;
-	  p position = -18.0013,-13.2079,-32.6443,0x6fabfbe5;
-	}
-}
-[t:grass_sea_05,n:0x06200031]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0436194,0,0.999048;
-	  p position = -4.72379,-13.7171,-35.1372,0x6fabfbe5;
-	}
-}
-[t:grass_sea_05,n:0x06200032]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.930418,0,0.366501;
-	  p position = 1.30442,-13.738,-37.4664,0x6fabfbe5;
-	}
-}
-[t:grass_sea_05,n:0x06200033]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.986286,0,0.165047;
-	  p position = -9.0747,-13.252,-32.4768,0x6fabfbe5;
-	}
-}
-[t:grass_sea_02,n:0x0620004a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.026177,0,0.999657;
-	  p position = -17.9351,-13.2706,-49.6466,0x6fabfbe5;
-	}
-}
-[t:grass_sea_02,n:0x0620004b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.999391,0,-0.0348997;
-	  p position = 2.05608,-13.25,-58.6088,0x6fabfbe5;
-	}
-}
-[t:aloe_des_01,n:0x06200169]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.951056,0,-0.309017;
-	  p position = -12.6082,-13.4314,-34.2648,0x6fabfbe5;
-	}
-}
-[t:aloe_des_01,n:0x0620016c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.978148,0,-0.207912;
-	  p position = 3.26661,-13.6185,-35.1239,0x6fabfbe5;
-	}
-}
-[t:grass_sea_04,n:0x06200218]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.771624,0,-0.636078;
-	  p position = -18.8168,-13.75,-39.2034,0x6fabfbe5;
-	}
-}
-[t:grass_sea_04,n:0x06200219]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.93358,0,-0.358368;
-	  p position = -12.4191,-13.75,-38.9115,0x6fabfbe5;
-	}
-}
-[t:grass_sea_03,n:0x06200226]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.300706,0,0.953717;
-	  p position = -0.345726,0,0.226828,0x32cd25fd;
-	}
-}
-[t:grass_sea_03,n:0x06200225]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.173648,0,0.984808;
-	  p position = 2.50188,0,-1.50648,0x6616cca9;
-	}
-}
-[t:grass_sea_03,n:0x06200227]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.97237,0,-0.233445;
-	  p position = -1.46053,0,-1.08338,0x6616cca9;
-	}
-}
-[t:grass_sea_03,n:0x06200228]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.984808,0,-0.173648;
-	  p position = -1.25026,0,1.08947,0x736138cc;
-	}
-}
-[t:grass_sea_05,n:0x06200034]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.551937,0,0.833886;
-	  p position = -0.982494,-1.90735e-006,0.250021,0xb777211e;
-	}
-}
-[t:grass_sea_03,n:0x06200229]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.325568,0,-0.945519;
-	  p position = -0.466333,0,1.87953,0x64755b82;
-	}
-}
-[t:aloe_des_01,n:0x06200164]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.182235,0,-0.983255;
-	  p position = 0.71467,0,0.534853,0x43698dd1;
-	}
-}
-[t:bush_des_06,n:0x0620008a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.965926,0,0.258819;
-	  p position = -3.19134,0,-0.431571,0x82d9af6a;
-	}
-}
-[t:bush_temp,n:0x0620030b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.98361;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -1.14457,0,1.7316,0x82d9af6a;
-	}
-}
-[t:bush_des_06,n:0x0620007a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.96363,0,-0.267239;
-	  p position = 2.38397,0,0.564003,0xa9449919;
-	}
-}
-[t:bush_des_06,n:0x06200088]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.894934,0,-0.446198;
-	  p position = 3.9342,0,1.36479,0xa9449919;
-	}
-}
-[t:bush_des_06,n:0x06200089]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.793353,0,-0.608762;
-	  p position = -0.397837,0,1.15652,0xa9449919;
-	}
-}
-[t:bush_sea_06,n:0x06200067]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.984808,0,0.173648;
-	  p position = -0.922734,0,0.503235,0x59f6f0ff;
-	}
-}
-[t:bush_sea_08,n:0x0620006b]
+[t:aloe_des_01,n:0x06200187]
 {
 	[aspect]
 	{
@@ -4003,10 +3427,10 @@
 	[placement]
 	{
 	  q orientation = 0,0.5,0,-0.866026;
-	  p position = 2.15541,0,-0.301443,0x59f6f0ff;
+	  p position = -2.4191,-0.0872841,3.08483,0x4a5fa015;
 	}
 }
-[t:bush_des_06,n:0x0620007b]
+[t:aloe_des_01,n:0x06200188]
 {
 	[aspect]
 	{
@@ -4014,183 +3438,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.991445,0,0.130526;
-	  p position = 0.896725,-12,-1.74473,0xa81d7ea5;
+	  q orientation = 0,0.034899,0,-0.999391;
+	  p position = -3.6905,-0.0935478,3.53619,0x4a5fa015;
 	}
 }
-[t:bush_des_06,n:0x06200087]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.894934,0,-0.446198;
-	  p position = 1.83477,-12,-0.19565,0xa81d7ea5;
-	}
-}
-[t:bush_des_06,n:0x06200086]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.566406,0,-0.824126;
-	  p position = 0.985599,0,1.64631,0x675779df;
-	}
-}
-[t:bush_des_05,n:0x06200486]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.00272;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.99767,0,-0.068224;
-	  p position = -1.32763,0,1.63386,0x675779df;
-	}
-}
-[t:bush_des_04,n:0x06200489]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.90702;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.9515,0,0.30765;
-	  p position = 1.96901,0,-1.50027,0x675779df;
-	}
-}
-[t:rock_des_02,n:0x062000b6]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.139173,0,0.990268;
-	  p position = -3.03966,0,0.239192,0xf5f8ad5b;
-	}
-}
-[t:cattail_grs_01,n:0x06200480]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.93885;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.896094,0,-0.443864;
-	  p position = -0.80238,0,1.48208,0x797b42b7;
-	}
-}
-[t:cattail_grs_01,n:0x06200481]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.69326;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.514313,0,0.857602;
-	  p position = 0.261439,0,1.46431,0x797b42b7;
-	}
-}
-[t:tent_zaurask,n:0x062002a0]
-{
-	[placement]
-	{
-	  q orientation = 0,-0.258819,0,0.965926;
-	  p position = -3.42053,0,-0.882864,0x3f062e69;
-	}
-}
-[t:bush_grs_09,n:0x0620048a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.18907;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.97736,0,-0.211582;
-	  p position = 3.01398,0,1.69675,0x3f062e69;
-	}
-}
-[t:aloe_des_01,n:0x06200165]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0610483,0,-0.998135;
-	  p position = 1.37409,0,1.19753,0x896c430a;
-	}
-}
-[t:rock_des_01,n:0x06200079]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.906308,0,-0.422618;
-	  p position = 0.874229,-1.90735e-006,-1.4175,0xecc1c871;
-	}
-}
-[t:rock_des_02,n:0x062000b7]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.25038,0,0.968148;
-	  p position = 1.79612,9.53674e-007,0.25914,0xecc1c871;
-	}
-}
-[t:rock_des_02,n:0x062000b8]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.788011,0,0.615662;
-	  p position = -0.00637436,0,1.3126,0xecc1c871;
-	}
-}
-[t:rock_des_01,n:0x062000b3]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.95882,0,0.284015;
-	  p position = 3.29699,0,1.51963,0x139b4519;
-	}
-}
-[t:tent_zaurask,n:0x062002a2]
-{
-	[placement]
-	{
-	  q orientation = 0,-0.608762,0,0.793353;
-	  p position = 1.24403,0,1.54044,0x37326556;
-	}
-}
-[t:bush_des_06,n:0x0620007d]
+[t:seaweed_glb_03,n:0x06200008]
 {
 	[aspect]
 	{
@@ -4199,10 +3451,10 @@
 	[placement]
 	{
 	  q orientation = 0,0.507538,0,-0.861629;
-	  p position = 2.92264,0,1.46489,0x93624705;
+	  p position = -16.7537,-13.2498,-49.0169,0xf23e61eb;
 	}
 }
-[t:bush_des_02,n:0x062000db]
+[t:seaweed_glb_03,n:0x0620000a]
 {
 	[aspect]
 	{
@@ -4210,11 +3462,155 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.0784588,0,-0.996917;
-	  p position = -1.02263,2,3.55249,0x2ce1e369;
+	  q orientation = 0,0.2377,0,0.971339;
+	  p position = -15.9018,-13.2525,-57.3702,0xf23e61eb;
 	}
 }
-[t:bush_des_02,n:0x062000dc]
+[t:grass_sea_05,n:0x06200017]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.838671,0,0.544639;
+	  p position = -8.45071,-13.5226,-33.6724,0xf23e61eb;
+	}
+}
+[t:grass_sea_05,n:0x06200018]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.258819,0,0.965926;
+	  p position = -10.091,-13.5143,-34.4554,0xf23e61eb;
+	}
+}
+[t:grass_sea_05,n:0x06200036]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.788011,0,-0.615662;
+	  p position = -2.88294,-13.2,-31.8432,0xf23e61eb;
+	}
+}
+[t:grass_sea_05,n:0x06200037]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.927184,0,-0.374607;
+	  p position = -16.2855,-13.2,-31.716,0xf23e61eb;
+	}
+}
+[t:grass_sea_02,n:0x06200041]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0610485,0,0.998135;
+	  p position = -15.6492,-13.3877,-41.102,0xf23e61eb;
+	}
+}
+[t:grass_sea_02,n:0x06200042]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.948324,0,-0.317305;
+	  p position = -3.8608,-13.2213,-45.2781,0xf23e61eb;
+	}
+}
+[t:aloe_des_01,n:0x06200177]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.956305,0,0.292372;
+	  p position = -18.3075,-13.2,-31.7953,0xf23e61eb;
+	}
+}
+[t:aloe_des_01,n:0x06200179]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0871554,0,-0.996195;
+	  p position = 3.73326,-13.4529,-34.4618,0xf23e61eb;
+	}
+}
+[t:aloe_des_01,n:0x0620017a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.793353,0,0.608761;
+	  p position = 2.12804,-13.2151,-32.9525,0xf23e61eb;
+	}
+}
+[t:aloe_des_01,n:0x0620017b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,-0.382684;
+	  p position = 1.80968,-13.4728,-34.5697,0xf23e61eb;
+	}
+}
+[t:aloe_des_01,n:0x06200186]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.945519,0,0.325568;
+	  p position = -3.15868,-13.75,-38.8573,0xf23e61eb;
+	}
+}
+[t:grass_sea_04,n:0x06200220]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.422618,0,0.906308;
+	  p position = -7.98682,-13.3938,-44.206,0xf23e61eb;
+	}
+}
+[t:grass_sea_03,n:0x06200221]
 {
 	[aspect]
 	{
@@ -4223,10 +3619,10 @@
 	[placement]
 	{
 	  q orientation = 0,0.939693,0,0.34202;
-	  p position = 1.93976,2,3.9752,0x2ce1e369;
+	  p position = -6.84131,-13.2664,-53.7139,0xf23e61eb;
 	}
 }
-[t:rock_des_06,n:0x06200015]
+[t:grass_sea_04,n:0x0620020c]
 {
 	[aspect]
 	{
@@ -4234,11 +3630,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.996195,0,-0.0871552;
-	  p position = -2.86047,0,0.542458,0x7bf73c1a;
+	  q orientation = 0,0.891006,0,-0.453991;
+	  p position = -10.8618,-0.0870361,3.06675,0x0af8a878;
 	}
 }
-[t:bush_sea_06,n:0x06200060]
+[t:grass_sea_05,n:0x0620003a]
 {
 	[aspect]
 	{
@@ -4246,11 +3642,35 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.978148,0,0.207912;
-	  p position = 2.90787,0,-1.74345,0xbdc7c219;
+	  q orientation = 0,0.991445,0,0.130526;
+	  p position = 0.0814991,-13.5819,-35.2621,0xb397c5a0;
 	}
 }
-[t:aloe_des_01,n:0x0620023b]
+[t:grass_sea_05,n:0x0620003b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.936672,0,0.350207;
+	  p position = -7.26476,-13.75,-36.5432,0xb397c5a0;
+	}
+}
+[t:grass_sea_05,n:0x0620003d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0958451,0,-0.995396;
+	  p position = -12.9786,-13.3926,-34.1878,0xb397c5a0;
+	}
+}
+[t:grass_sea_02,n:0x06200044]
 {
 	[aspect]
 	{
@@ -4259,10 +3679,10 @@
 	[placement]
 	{
 	  q orientation = 0,0.681998,0,0.731354;
-	  p position = -0.193851,3.8147e-006,-1.76462,0xf933afea;
+	  p position = -18.0145,-13.2608,-46.8725,0xb397c5a0;
 	}
 }
-[t:bush_sea_06,n:0x06200061]
+[t:aloe_des_01,n:0x06200170]
 {
 	[aspect]
 	{
@@ -4270,11 +3690,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.325568,0,-0.945519;
-	  p position = -2.1013,-1.2,2.74978,0x29b4dad4;
+	  q orientation = 0,0.67559,0,0.737277;
+	  p position = -5.96333,-13.6895,-36.0879,0xb397c5a0;
 	}
 }
-[t:bush_sea_06,n:0x06200062]
+[t:grass_sea_04,n:0x0620020f]
 {
 	[aspect]
 	{
@@ -4282,11 +3702,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.819152,0,0.573576;
-	  p position = -3.57874,-1.2,1.74391,0x29b4dad4;
+	  q orientation = 0,-0.224952,0,-0.97437;
+	  p position = -6.1375,-13.2686,-54.1445,0xb397c5a0;
 	}
 }
-[t:bush_des_06,n:0x062000a2]
+[t:grass_sea_04,n:0x0620021a]
 {
 	[aspect]
 	{
@@ -4294,11 +3714,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.390731,0,0.920505;
-	  p position = 1.51175,-1.2,-3.71805,0x29b4dad4;
+	  q orientation = 0,0.165047,0,-0.986285;
+	  p position = -7.98731,-13.2255,-45.3193,0xb397c5a0;
 	}
 }
-[t:bush_des_06,n:0x062000a3]
+[t:seaweed_glb_03,n:0x0620000b]
 {
 	[aspect]
 	{
@@ -4306,11 +3726,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.642787,0,-0.766045;
-	  p position = 1.9967,-1.2,-2.30768,0x29b4dad4;
+	  q orientation = 0,0.75471,0,0.656059;
+	  p position = -6.59546,-13.2848,-52.1747,0x1914c3d9;
 	}
 }
-[t:aloe_des_01,n:0x06200160]
+[t:grass_sea_05,n:0x0620001a]
 {
 	[aspect]
 	{
@@ -4318,8 +3738,356 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.999848,0,-0.0174526;
-	  p position = 2.75348,-1.2,3.7911,0x29b4dad4;
+	  q orientation = 0,0.522499,0,0.85264;
+	  p position = -8.68815,-13.75,-36.229,0x1914c3d9;
+	}
+}
+[t:grass_sea_05,n:0x0620001b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.469471,0,-0.882948;
+	  p position = -14.5862,-13.2879,-33.608,0x1914c3d9;
+	}
+}
+[t:grass_sea_05,n:0x0620003c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.0348998,0,-0.99939;
+	  p position = 3.58295,-13.75,-36.1436,0x1914c3d9;
+	}
+}
+[t:grass_sea_05,n:0x0620003f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.529919,0,-0.848048;
+	  p position = -14.8021,-13.7345,-37.0134,0x1914c3d9;
+	}
+}
+[t:grass_sea_02,n:0x06200043]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.939693,0,-0.34202;
+	  p position = -12.9596,-13.1664,-47.8191,0x1914c3d9;
+	}
+}
+[t:aloe_des_01,n:0x06200189]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.777146,0,0.62932;
+	  p position = -2.49235,-13.2465,-59.5229,0x1914c3d9;
+	}
+}
+[t:grass_sea_04,n:0x0620021b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.566407,0,0.824126;
+	  p position = -1.76104,-13.2813,-46.5079,0x1914c3d9;
+	}
+}
+[t:grass_sea_04,n:0x0620021c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.515038,0,-0.857167;
+	  p position = -16.0651,-13.3278,-44.7024,0x1914c3d9;
+	}
+}
+[t:grass_sea_04,n:0x0620021d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.67559,0,-0.737278;
+	  p position = -10.8803,-13.2636,-44.2654,0x1914c3d9;
+	}
+}
+[t:grass_sea_04,n:0x0620021e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.997564,0,0.0697563;
+	  p position = -4.61281,-13.2654,-45.1654,0x1914c3d9;
+	}
+}
+[t:grass_sea_04,n:0x0620021f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,0.382683;
+	  p position = -6.95639,-13.2153,-45.7439,0x1914c3d9;
+	}
+}
+[t:seaweed_glb_03,n:0x0620000c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.275637,0,-0.961262;
+	  p position = -17.9101,-13.2448,-59.275,0xed7a8088;
+	}
+}
+[t:seaweed_glb_03,n:0x0620000d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,1,0,-1.62921e-007;
+	  p position = 3.29734,-13.2326,-47.6586,0xed7a8088;
+	}
+}
+[t:grass_sea_05,n:0x0620001f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.994522,0,-0.104529;
+	  p position = -14.4274,-13.2641,-33.4407,0xed7a8088;
+	}
+}
+[t:grass_sea_05,n:0x06200020]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.987688,0,-0.156435;
+	  p position = -5.30437,-13.6031,-34.7479,0xed7a8088;
+	}
+}
+[t:grass_sea_04,n:0x06200021]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.622515,0,0.782608;
+	  p position = 2.81513,-13.2,-31.8913,0xed7a8088;
+	}
+}
+[t:grass_sea_05,n:0x0620003e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.608761,0,-0.793353;
+	  p position = -17.1839,-13.2,-31.9524,0xed7a8088;
+	}
+}
+[t:grass_sea_02,n:0x06200045]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0261767,0,-0.999657;
+	  p position = -16.9917,-13.3656,-43.116,0xed7a8088;
+	}
+}
+[t:grass_sea_02,n:0x06200046]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.906308,0,0.422618;
+	  p position = -6.53918,-13.3367,-43.5292,0xed7a8088;
+	}
+}
+[t:grass_sea_04,n:0x0620020b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.275637,0,0.961262;
+	  p position = 1.08473,-13.2369,-56.7511,0xed7a8088;
+	}
+}
+[t:grass_sea_04,n:0x0620020e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.906308,0,0.422618;
+	  p position = -14.6208,-13.2199,-47.3542,0xed7a8088;
+	}
+}
+[t:grass_sea_04,n:0x06200210]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.777146,0,0.62932;
+	  p position = -13.7144,-13.1742,-52.8361,0xed7a8088;
+	}
+}
+[t:aloe_des_01,n:0x06200171]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.948324,0,0.317304;
+	  p position = -1.97241,0,-0.783133,0x5de01e2e;
+	}
+}
+[t:cattail_grs_01,n:0x0620047e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.79432;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 1.96677,0,-0.462524,0x5de01e2e;
+	}
+}
+[t:cattail_grs_01,n:0x0620047f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 2.04325;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.920357,0,0.391079;
+	  p position = 0.842756,0,-0.859131,0x5de01e2e;
+	}
+}
+[t:grass_sea_05,n:0x0620001d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.760405,0,-0.649448;
+	  p position = 3.06345,-1.90735e-006,0.545027,0xbf27a348;
+	}
+}
+[t:aloe_des_01,n:0x0620022a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.760406,0,-0.649448;
+	  p position = 1.2647,0,0.474617,0xbf27a348;
+	}
+}
+[t:aloe_des_01,n:0x0620022b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.95882,0,0.284015;
+	  p position = -0.505602,0,1.83323,0xbf27a348;
+	}
+}
+[t:aloe_des_01,n:0x0620022c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.999962,0,0.00872632;
+	  p position = 1.10923,-3.8147e-006,1.89652,0xbf27a348;
+	}
+}
+[t:grass_sea_05,n:0x0620001e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.777146,0,-0.629321;
+	  p position = -3.35603,0,0.01264,0x268d8f87;
 	}
 }
 [t:aloe_des_01,n:0x0620023c]
@@ -4550,7 +4318,7 @@
 	  p position = -1.82326,0,1.30235,0x4af8bd47;
 	}
 }
-[t:bush_des_02,n:0x062000de]
+[t:bush_sea_06,n:0x06200061]
 {
 	[aspect]
 	{
@@ -4558,11 +4326,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.224951,0,-0.97437;
-	  p position = -0.0466061,-5.90393,-1.9368,0xf8ed9df0;
+	  q orientation = 0,0.325568,0,-0.945519;
+	  p position = -2.1013,-1.2,2.74978,0x29b4dad4;
 	}
 }
-[t:bush_des_02,n:0x062000e9]
+[t:bush_sea_06,n:0x06200062]
 {
 	[aspect]
 	{
@@ -4570,33 +4338,643 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.999657,0,-0.0261771;
-	  p position = -1.30153,-5.83341,-1.66972,0xf8ed9df0;
+	  q orientation = 0,0.819152,0,0.573576;
+	  p position = -3.57874,-1.2,1.74391,0x29b4dad4;
 	}
 }
-[t:basket_des_01,n:0x06200314]
+[t:bush_des_06,n:0x062000a2]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.390731,0,0.920505;
+	  p position = 1.51175,-1.2,-3.71805,0x29b4dad4;
+	}
+}
+[t:bush_des_06,n:0x062000a3]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.642787,0,-0.766045;
+	  p position = 1.9967,-1.2,-2.30768,0x29b4dad4;
+	}
+}
+[t:aloe_des_01,n:0x06200160]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.999848,0,-0.0174526;
+	  p position = 2.75348,-1.2,3.7911,0x29b4dad4;
+	}
+}
+[t:bush_sea_06,n:0x06200060]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.978148,0,0.207912;
+	  p position = 2.90787,0,-1.74345,0xbdc7c219;
+	}
+}
+[t:aloe_des_01,n:0x0620023b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.681998,0,0.731354;
+	  p position = -0.193851,3.8147e-006,-1.76462,0xf933afea;
+	}
+}
+[t:aloe_des_01,n:0x0620023a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.507538,0,0.861629;
+	  p position = -0.980057,0,0.484596,0x42ac3ba6;
+	}
+}
+[t:grass_sea_04,n:0x06200025]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.507538,0,-0.861629;
+	  p position = 1.91896,-1.90735e-006,-1.81361,0xc25c5365;
+	}
+}
+[t:grass_sea_01,n:0x06200023]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.71325,0,-0.700909;
+	  p position = 3.13736,1.90735e-006,-0.846343,0x5120bde5;
+	}
+}
+[t:grass_sea_04,n:0x06200024]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.615661,0,-0.788011;
+	  p position = 1.23331,0,0.0242214,0x5120bde5;
+	}
+}
+[t:grass_sea_05,n:0x06200039]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.700909,0,-0.713251;
+	  p position = 0.494411,0,1.66243,0x455c2e8d;
+	}
+}
+[t:seaweed_glb_03,n:0x0620000e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.622515,0,0.782608;
+	  p position = 3.70606,-13.25,-55.9793,0xd3434419;
+	}
+}
+[t:grass_sea_01,n:0x06200022]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.461748,0,-0.887011;
+	  p position = -11.5182,-13.2353,-32.885,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x06200026]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.62932,0,-0.777146;
+	  p position = 1.40523,-13.2,-31.86,0xd3434419;
+	}
+}
+[t:grass_sea_02,n:0x06200047]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.936672,0,-0.350208;
+	  p position = -8.50665,-13.2294,-48.8047,0xd3434419;
+	}
+}
+[t:aloe_des_01,n:0x06200166]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.422618,0,0.906308;
+	  p position = -19.7095,-13.3152,-33.911,0xd3434419;
+	}
+}
+[t:aloe_des_01,n:0x06200167]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.978148,0,0.207912;
+	  p position = -16.2703,-13.5957,-34.9129,0xd3434419;
+	}
+}
+[t:aloe_des_01,n:0x06200168]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.636078,0,0.771625;
+	  p position = -19.7712,-13.6142,-35.1069,0xd3434419;
+	}
+}
+[t:grass_sea_01,n:0x06200207]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.771624,0,-0.636078;
+	  p position = -2.86021,-13.379,-40.3415,0xd3434419;
+	}
+}
+[t:grass_sea_01,n:0x06200208]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,-0.382684;
+	  p position = -13.8859,-13.3803,-40.9337,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x06200209]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.688354,0,-0.725375;
+	  p position = -8.83913,-13.4546,-39.9664,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x0620020a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.5373,0,0.843391;
+	  p position = 1.83998,-13.286,-43.0894,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x0620020d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.993572,0,0.113203;
+	  p position = -11.0695,-13.2363,-59.1558,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x06200212]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.636078,0,-0.771625;
+	  p position = -17.7891,-13.75,-38.0389,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x06200213]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.669131,0,0.743145;
+	  p position = -8.29467,-13.75,-35.741,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x06200214]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.461748,0,-0.887011;
+	  p position = 1.90039,-13.7425,-36.5558,0xd3434419;
+	}
+}
+[t:grass_sea_04,n:0x06200029]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.688354,0,-0.725375;
+	  p position = -11.913,-13.2,-31.9673,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x0620002a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.798635,0,-0.601815;
+	  p position = -13.6068,-13.7562,-37.389,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x0620002b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.182236,0,0.983255;
+	  p position = -1.01848,-13.6847,-36.6489,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x0620002c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0697565,0,0.997564;
+	  p position = -2.91945,-13.4255,-33.4937,0x96e7651a;
+	}
+}
+[t:grass_sea_02,n:0x0620002e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.669131,0,0.743145;
+	  p position = -0.0672874,-13.6022,-35.3776,0x96e7651a;
+	}
+}
+[t:grass_sea_02,n:0x06200048]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.366501,0,0.930418;
+	  p position = -18.9294,-13.25,-50.6776,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x06200211]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.861629,0,-0.507539;
+	  p position = -11.2349,-13.312,-46.607,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x06200215]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.819152,0,-0.573577;
+	  p position = -15.4021,-13.7161,-36.2587,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x06200216]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.267238,0,0.96363;
+	  p position = -2.81769,-13.75,-38.7236,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x06200217]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.507538,0,-0.861629;
+	  p position = -7.83057,-13.75,-38.3409,0x96e7651a;
+	}
+}
+[t:grass_sea_04,n:0x06200027]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.366501,0,-0.930418;
+	  p position = 2.68979,0,0.0365,0xab1e6e3a;
+	}
+}
+[t:grass_sea_03,n:0x06200226]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.300706,0,0.953717;
+	  p position = -0.345726,0,0.226828,0x32cd25fd;
+	}
+}
+[t:grass_sea_03,n:0x06200225]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.173648,0,0.984808;
+	  p position = 2.50188,0,-1.50648,0x6616cca9;
+	}
+}
+[t:grass_sea_03,n:0x06200227]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.97237,0,-0.233445;
+	  p position = -1.46053,0,-1.08338,0x6616cca9;
+	}
+}
+[t:grass_sea_04,n:0x06200028]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0958458,0,0.995396;
+	  p position = 1.90687,-1.90735e-006,-0.99585,0x37198ed2;
+	}
+}
+[t:grass_sea_02,n:0x0620005f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.989016,0,-0.14781;
+	  p position = -1.17132,0,-0.84906,0x3c4d05a8;
+	}
+}
+[t:grass_sea_03,n:0x06200224]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.446198,0,-0.894935;
+	  p position = 0.28841,0,1.95991,0x3c4d05a8;
+	}
+}
+[t:grass_sea_03,n:0x06200228]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.984808,0,-0.173648;
+	  p position = -1.25026,0,1.08947,0x736138cc;
+	}
+}
+[t:grass_sea_03,n:0x06200229]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.325568,0,-0.945519;
+	  p position = -0.466333,0,1.87953,0x64755b82;
+	}
+}
+[t:aloe_des_01,n:0x06200165]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0610483,0,-0.998135;
+	  p position = 1.37409,0,1.19753,0x896c430a;
+	}
+}
+[t:cattail_grs_01,n:0x06200480]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.93885;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.896094,0,-0.443864;
+	  p position = -0.80238,0,1.48208,0x797b42b7;
+	}
+}
+[t:cattail_grs_01,n:0x06200481]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.69326;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.514313,0,0.857602;
+	  p position = 0.261439,0,1.46431,0x797b42b7;
+	}
+}
+[t:rock_des_01,n:0x06200079]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.906308,0,-0.422618;
+	  p position = 0.874229,-1.90735e-006,-1.4175,0xecc1c871;
+	}
+}
+[t:rock_des_02,n:0x062000b7]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.25038,0,0.968148;
+	  p position = 1.79612,9.53674e-007,0.25914,0xecc1c871;
+	}
+}
+[t:rock_des_02,n:0x062000b8]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.788011,0,0.615662;
+	  p position = -0.00637436,0,1.3126,0xecc1c871;
+	}
+}
+[t:rock_des_01,n:0x062000b3]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.95882,0,0.284015;
+	  p position = 3.29699,0,1.51963,0x139b4519;
+	}
+}
+[t:tent_zaurask,n:0x062002a2]
 {
 	[placement]
 	{
-	  p position = 3.53484,0,-0.514906,0xb99e1472;
+	  q orientation = 0,-0.608762,0,0.793353;
+	  p position = 1.24403,0,1.54044,0x37326556;
 	}
 }
-[t:basket_des_02,n:0x06200315]
+[t:bush_des_06,n:0x0620007d]
 {
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
 	[placement]
 	{
-	  p position = -2.83921,0,1.87907,0xb99e1472;
+	  q orientation = 0,0.507538,0,-0.861629;
+	  p position = 2.92264,0,1.46489,0x93624705;
 	}
 }
-[t:bed_glb_hammock,n:0x0620031a]
-{
-	[placement]
-	{
-	  q orientation = 0,0.382683,0,0.923879;
-	  p position = -2.76138,0,-1.92717,0xb99e1472;
-	}
-}
-[t:bush_des_02,n:0x062000ef]
+[t:bush_des_02,n:0x062000db]
 {
 	[aspect]
 	{
@@ -4605,15 +4983,67 @@
 	[placement]
 	{
 	  q orientation = 0,0.0784588,0,-0.996917;
-	  p position = 0.810507,8,5.00242,0xcdf35600;
+	  p position = -1.02263,2,3.55249,0x2ce1e369;
 	}
 }
-[t:lamp_glb_post,n:0x0620025f]
+[t:bush_des_02,n:0x062000dc]
 {
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
 	[placement]
 	{
-	  q orientation = 0,1,0,0;
-	  p position = 0.741673,-6,-5.82667,0xb03df306;
+	  q orientation = 0,0.939693,0,0.34202;
+	  p position = 1.93976,2,3.9752,0x2ce1e369;
+	}
+}
+[t:rock_des_06,n:0x06200015]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.996195,0,-0.0871552;
+	  p position = -2.86047,0,0.542458,0x7bf73c1a;
+	}
+}
+[t:bush_des_06,n:0x0620008b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.99863,0,-0.0523361;
+	  p position = 1.39506,0,1.84261,0xa0ea3f38;
+	}
+}
+[t:bush_des_06,n:0x062000b4]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.771624,0,-0.636078;
+	  p position = 1.65442,3.99257,-0.0358582,0xe40118a7;
+	}
+}
+[t:bush_des_02,n:0x062000dd]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.34202,0,0.939693;
+	  p position = -6.98359,-3.90573,-1.92396,0x4375a913;
 	}
 }
 [t:chair_glb_05,n:0x06200070]
@@ -4662,6 +5092,22 @@
 	[placement]
 	{
 	  p position = 0.439469,0,1.1861,0x5e439ba1;
+	}
+}
+[t:lamp_glb_oil_02,n:0x0620075a]
+{
+	[placement]
+	{
+	  q orientation = 0,-1,0,-1.49012e-007;
+	  p position = -2.22594,-3.335,-0.666751,0xed0655ac;
+	}
+}
+[t:lamp_glb_post,n:0x0620025f]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,0;
+	  p position = 0.741673,-6,-5.82667,0xb03df306;
 	}
 }
 [t:bush_des_02,n:0x062000da]
@@ -5252,6 +5698,410 @@
 	  p position = -0.344868,-3.8147e-006,1.55486,0x77cd3713;
 	}
 }
+[t:tent_zaurask,n:0x062002a0]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.258819,0,0.965926;
+	  p position = -3.42053,0,-0.882864,0x3f062e69;
+	}
+}
+[t:bush_grs_09,n:0x0620048a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.18907;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.97736,0,-0.211582;
+	  p position = 3.01398,0,1.69675,0x3f062e69;
+	}
+}
+[t:rock_des_02,n:0x062000b6]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.139173,0,0.990268;
+	  p position = -3.03966,0,0.239192,0xf5f8ad5b;
+	}
+}
+[t:bush_des_06,n:0x06200086]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.566406,0,-0.824126;
+	  p position = 0.985599,0,1.64631,0x675779df;
+	}
+}
+[t:bush_des_05,n:0x06200486]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.00272;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.99767,0,-0.068224;
+	  p position = -1.32763,0,1.63386,0x675779df;
+	}
+}
+[t:bush_des_04,n:0x06200489]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.90702;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.9515,0,0.30765;
+	  p position = 1.96901,0,-1.50027,0x675779df;
+	}
+}
+[t:bush_des_06,n:0x0620007b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.991445,0,0.130526;
+	  p position = 0.896725,-12,-1.74473,0xa81d7ea5;
+	}
+}
+[t:bush_des_06,n:0x06200087]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.894934,0,-0.446198;
+	  p position = 1.83477,-12,-0.19565,0xa81d7ea5;
+	}
+}
+[t:bush_des_06,n:0x0620007a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.96363,0,-0.267239;
+	  p position = 2.38397,0,0.564003,0xa9449919;
+	}
+}
+[t:bush_des_06,n:0x06200088]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.894934,0,-0.446198;
+	  p position = 3.9342,0,1.36479,0xa9449919;
+	}
+}
+[t:bush_des_06,n:0x06200089]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.793353,0,-0.608762;
+	  p position = -0.397837,0,1.15652,0xa9449919;
+	}
+}
+[t:bush_des_06,n:0x0620008a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.965926,0,0.258819;
+	  p position = -3.19134,0,-0.431571,0x82d9af6a;
+	}
+}
+[t:bush_temp,n:0x0620030b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.98361;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -1.14457,0,1.7316,0x82d9af6a;
+	}
+}
+[t:aloe_des_01,n:0x06200164]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.182235,0,-0.983255;
+	  p position = 0.71467,0,0.534853,0x43698dd1;
+	}
+}
+[t:grass_sea_05,n:0x06200034]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.551937,0,0.833886;
+	  p position = -0.982494,-1.90735e-006,0.250021,0xb777211e;
+	}
+}
+[t:seaweed_glb_03,n:0x0620000f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.636078,0,0.771625;
+	  p position = -12.3804,-13.1815,-52.9524,0x6fabfbe5;
+	}
+}
+[t:grass_sea_02,n:0x0620002d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.968148,0,0.25038;
+	  p position = -12.2533,-13.2779,-33.556,0x6fabfbe5;
+	}
+}
+[t:grass_sea_02,n:0x0620002f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.782608,0,0.622515;
+	  p position = -18.0013,-13.2079,-32.6443,0x6fabfbe5;
+	}
+}
+[t:grass_sea_05,n:0x06200031]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0436194,0,0.999048;
+	  p position = -4.72379,-13.7171,-35.1372,0x6fabfbe5;
+	}
+}
+[t:grass_sea_05,n:0x06200032]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.930418,0,0.366501;
+	  p position = 1.30442,-13.738,-37.4664,0x6fabfbe5;
+	}
+}
+[t:grass_sea_05,n:0x06200033]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.986286,0,0.165047;
+	  p position = -9.0747,-13.252,-32.4768,0x6fabfbe5;
+	}
+}
+[t:grass_sea_02,n:0x0620004a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.026177,0,0.999657;
+	  p position = -17.9351,-13.2706,-49.6466,0x6fabfbe5;
+	}
+}
+[t:grass_sea_02,n:0x0620004b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.999391,0,-0.0348997;
+	  p position = 2.05608,-13.25,-58.6088,0x6fabfbe5;
+	}
+}
+[t:aloe_des_01,n:0x06200169]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.951056,0,-0.309017;
+	  p position = -12.6082,-13.4314,-34.2648,0x6fabfbe5;
+	}
+}
+[t:aloe_des_01,n:0x0620016c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.978148,0,-0.207912;
+	  p position = 3.26661,-13.6185,-35.1239,0x6fabfbe5;
+	}
+}
+[t:grass_sea_04,n:0x06200218]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.771624,0,-0.636078;
+	  p position = -18.8168,-13.75,-39.2034,0x6fabfbe5;
+	}
+}
+[t:grass_sea_04,n:0x06200219]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.93358,0,-0.358368;
+	  p position = -12.4191,-13.75,-38.9115,0x6fabfbe5;
+	}
+}
+[t:aloe_des_01,n:0x0620016d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.551937,0,-0.833886;
+	  p position = -3.46243,0,-1.12751,0x2516fd52;
+	}
+}
+[t:bush_sea_06,n:0x06200068]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.422618,0,0.906308;
+	  p position = 1.84284,0,3.80815,0xc7ee1960;
+	}
+}
+[t:bush_sea_06,n:0x06200069]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.422618,0,0.906308;
+	  p position = 2.83202,0,-1.66466,0xc7ee1960;
+	}
+}
+[t:bush_sea_08,n:0x0620006a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.688354,0,-0.725375;
+	  p position = -1.51294,1.90735e-006,0.850281,0xc7ee1960;
+	}
+}
+[t:bush_sea_06,n:0x06200067]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.984808,0,0.173648;
+	  p position = -0.922734,0,0.503235,0x59f6f0ff;
+	}
+}
+[t:bush_sea_08,n:0x0620006b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.5,0,-0.866026;
+	  p position = 2.15541,0,-0.301443,0x59f6f0ff;
+	}
+}
+[t:tree_sea_cliff_02,n:0x06200254]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.951728,0,-0.306942;
+	  p position = -1.16518,-0.30101,0.0517139,0xff87abc9;
+	}
+}
 [t:bush_des_06,n:0x062000a7]
 {
 	[aspect]
@@ -5382,74 +6232,6 @@
 	{
 	  q orientation = 0,0.887011,0,-0.461749;
 	  p position = -0.102749,-5.72205e-006,-0.0825805,0xfdd88546;
-	}
-}
-[t:lamp_glb_oil_02,n:0x0620075a]
-{
-	[placement]
-	{
-	  q orientation = 0,-1,0,-1.49012e-007;
-	  p position = -2.22594,-3.335,-0.666751,0xed0655ac;
-	}
-}
-[t:bush_des_02,n:0x062000dd]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.34202,0,0.939693;
-	  p position = -6.98359,-3.90573,-1.92396,0x4375a913;
-	}
-}
-[t:bush_des_06,n:0x062000b4]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.771624,0,-0.636078;
-	  p position = 1.65442,3.99257,-0.0358582,0xe40118a7;
-	}
-}
-[t:bush_des_06,n:0x0620008b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.99863,0,-0.0523361;
-	  p position = 1.39506,0,1.84261,0xa0ea3f38;
-	}
-}
-[t:bush_des_06,n:0x0620008e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.948324,0,-0.317305;
-	  p position = -0.236802,-7.95461,0.494406,0x573ffc54;
-	}
-}
-[t:bush_des_06,n:0x0620008d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.99863,0,0.0523359;
-	  p position = -2.97107,0,0.404665,0x678f73c6;
 	}
 }
 [t:tree_des_dead_03,n:0x062004f8]
@@ -6119,103 +6901,7 @@
 	  p position = -0.595712,-6,-1.70592,0x77eb533f;
 	}
 }
-[t:bush_des_03,n:0x06200264]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.11481;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.99863,0,0.0523359;
-	  p position = -3.71375,9.53674e-007,1.71073,0x41bec363;
-	}
-}
-[t:bush_des_03,n:0x06200268]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.99034;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.681998,0,-0.731354;
-	  p position = 3.26126,-9.53674e-007,0.267087,0x41bec363;
-	}
-}
-[t:bush_des_03,n:0x06200260]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.85354;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.927184,0,0.374607;
-	  p position = -2.05657,0,3.2754,0x9966f039;
-	}
-}
-[t:bush_des_03,n:0x06200261]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.39958;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.113203,0,0.993572;
-	  p position = 0.446192,0,3.16549,0x9966f039;
-	}
-}
-[t:bush_des_03,n:0x06200262]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.0858;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.909961,0,-0.414693;
-	  p position = 1.07454,0,2.01049,0x9966f039;
-	}
-}
-[t:bush_des_03,n:0x06200263]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.00976;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0348992,0,-0.999391;
-	  p position = -1.17757,0,1.79836,0x9966f039;
-	}
-}
-[t:bush_des_03,n:0x06200266]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.33847;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.216439,0,-0.976296;
-	  p position = -3.58533,9.53674e-007,-1.19105,0x9966f039;
-	}
-}
-[t:bush_des_03,n:0x06200265]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.820739;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.999848,0,0.0174523;
-	  p position = 1.60141,0,-1.81137,0x46da032b;
-	}
-}
-[t:bush_des_02,n:0x062001b6]
+[t:bush_des_02,n:0x062000ef]
 {
 	[aspect]
 	{
@@ -6223,11 +6909,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.317304,0,-0.948324;
-	  p position = -3.2611,2,3.80343,0x00575fc0;
+	  q orientation = 0,0.0784588,0,-0.996917;
+	  p position = 0.810507,8,5.00242,0xcdf35600;
 	}
 }
-[t:bush_des_02,n:0x062001b9]
+[t:bush_des_06,n:0x0620008e]
 {
 	[aspect]
 	{
@@ -6235,11 +6921,49 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.0261767,0,-0.999657;
-	  p position = -1.59023,2,3.66471,0x00575fc0;
+	  q orientation = 0,0.948324,0,-0.317305;
+	  p position = -0.236802,-7.95461,0.494406,0x573ffc54;
 	}
 }
-[t:bush_des_02,n:0x062001b7]
+[t:basket_des_01,n:0x06200314]
+{
+	[placement]
+	{
+	  p position = 3.53484,0,-0.514906,0xb99e1472;
+	}
+}
+[t:basket_des_02,n:0x06200315]
+{
+	[placement]
+	{
+	  p position = -2.83921,0,1.87907,0xb99e1472;
+	}
+}
+[t:bed_glb_hammock,n:0x0620031a]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.923879;
+	  p position = -2.76138,0,-1.92717,0xb99e1472;
+	}
+}
+[t:torch_glb_stick,n:0x06200723]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 3.58615,-7.71496,-1.38807,0x0df614d0;
+	}
+}
+[t:torch_glb_stick,n:0x06200724]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -1.59443,-4.30751,-1.77121,0x0df614d0;
+	}
+}
+[t:tumbleweed_des_01,n:0x06200119]
 {
 	[aspect]
 	{
@@ -6247,11 +6971,38 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.948324,0,0.317305;
-	  p position = 1.10907,2,3.9198,0x85740f7a;
+	  q orientation = 0,0.85264,0,0.522498;
+	  p position = -0.306355,-6,-0.889408,0xf829ec56;
 	}
 }
-[t:bush_des_02,n:0x062001b8]
+[t:bench_csl_broken_01,n:0x06200318]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -3.07234,-5.88034,-0.259552,0xf829ec56;
+	}
+}
+[t:lamp_csl_02,n:0x06200323]
+{
+	[light_flicker_lightweight]
+	{
+	  x siege_light = 0x371BF5F2;
+	}
+	[placement]
+	{
+	  p position = 0.851788,-6,-1.1253,0xf829ec56;
+	}
+}
+[t:bed_glb_fort_01,n:0x06200309]
+{
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,0.382684;
+	  p position = -0.279081,-5.84867,-4.51698,0xe7118c30;
+	}
+}
+[t:bush_des_02,n:0x062000de]
 {
 	[aspect]
 	{
@@ -6259,11 +7010,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.608761,0,0.793353;
-	  p position = 2.57049,2,3.60626,0x85740f7a;
+	  q orientation = 0,0.224951,0,-0.97437;
+	  p position = -0.0466061,-5.90393,-1.9368,0xf8ed9df0;
 	}
 }
-[t:tree_des_dead_03,n:0x062001e2]
+[t:bush_des_02,n:0x062000e9]
 {
 	[aspect]
 	{
@@ -6271,11 +7022,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.241922,0,0.970296;
-	  p position = -3.56894,1,2.95837,0x599dcd62;
+	  q orientation = 0,0.999657,0,-0.0261771;
+	  p position = -1.30153,-5.83341,-1.66972,0xf8ed9df0;
 	}
 }
-[t:tree_des_dead_03,n:0x062001e3]
+[t:bush_des_02,n:0x062000e7]
 {
 	[aspect]
 	{
@@ -6283,11 +7034,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.622515,0,0.782608;
-	  p position = -1.30972,1,3.59989,0x599dcd62;
+	  q orientation = 0,0.956305,0,-0.292372;
+	  p position = -0.269267,-7.97582,-3.0527,0x07f6a7b7;
 	}
 }
-[t:tumbleweed_des_01,n:0x0620011d]
+[t:bush_des_02,n:0x062000e8]
 {
 	[aspect]
 	{
@@ -6295,11 +7046,49 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.866025,0,-0.5;
-	  p position = -1.63224,-0.191351,-0.382705,0x1a471165;
+	  q orientation = 0,0.861629,0,-0.507538;
+	  p position = 1.39023,-7.88703,-2.83378,0x07f6a7b7;
 	}
 }
-[t:tree_des_dead_03,n:0x062001e0]
+[t:basket_des_01,n:0x0620031b]
+{
+	[placement]
+	{
+	  p position = 2.23833,4,0.373428,0x81cfcb06;
+	}
+}
+[t:basket_des_02,n:0x0620031c]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 1.42418,4,0.200623,0x81cfcb06;
+	}
+}
+[t:basket_glb_01,n:0x0620031d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 2.85631,4,0.0791397,0x81cfcb06;
+	}
+}
+[t:basket_glb_02,n:0x0620031e]
+{
+	[placement]
+	{
+	  p position = 0.698746,4,0.0106354,0x81cfcb06;
+	}
+}
+[t:basket_glb_02,n:0x0620031f]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -0.0989437,4,0.0695648,0x81cfcb06;
+	}
+}
+[t:bush_des_02,n:0x062000e4]
 {
 	[aspect]
 	{
@@ -6307,103 +7096,20 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.350207,0,0.936672;
-	  p position = -2.22407,-0.999996,-2.71395,0x1a471165;
+	  q orientation = 0,-0.34202,0,0.939693;
+	  p position = 0.465443,4,-2.46444,0x4840b1f6;
 	}
 }
-[t:tree_des_dead_03,n:0x062001e1]
+[t:tree_des_yucca,n:0x062002f6]
 {
 	[aspect]
 	{
-	  f scale_multiplier = 1.5;
+	  f scale_multiplier = 1.33598;
 	}
 	[placement]
 	{
-	  q orientation = 0,0.970296,0,0.241922;
-	  p position = -3.87772,-0.696148,-1.39229,0x1a471165;
-	}
-}
-[t:tree_des_dead_03,n:0x062001e7]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.968148,0,-0.25038;
-	  p position = -1.3643,0.630108,3.46476,0x1a471165;
-	}
-}
-[t:bush_des_02,n:0x062001b2]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.95882,0,-0.284016;
-	  p position = -6.78221,-3.76678,-4.20448,0x884dedf4;
-	}
-}
-[t:bush_des_02,n:0x062001b5]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.878817,0,0.477159;
-	  p position = -5.39112,-3.95,-2.97037,0x884dedf4;
-	}
-}
-[t:bush_des_05,n:0x062001cd]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.85036;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.551937,0,-0.833886;
-	  p position = -1.45981,9.53674e-007,-2.18945,0x6484d88d;
-	}
-}
-[t:tree_des_yucca,n:0x06200335]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.97367;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.831147,0,-0.556052;
-	  p position = 0.456512,0,-3.48557,0x6484d88d;
-	}
-}
-[t:basket_des_02,n:0x0620004e]
-{
-	[placement]
-	{
-	  p position = 0.354202,-5.66774,-5.28169,0xc3ebc651;
-	}
-}
-[t:basket_des_01,n:0x06200051]
-{
-	[placement]
-	{
-	  q orientation = 0,1,0,0;
-	  p position = -1.09647,-5.94838,-2.81012,0xc3ebc651;
-	}
-}
-[t:basket_des_01,n:0x06200052]
-{
-	[placement]
-	{
-	  q orientation = 0,1,0,0;
-	  p position = -0.695648,-5.82067,-3.65006,0xc3ebc651;
+	  q orientation = 0,0.258819,0,0.965926;
+	  p position = 1.0475,4,3.2925,0x4840b1f6;
 	}
 }
 [t:bench_grs_02,n:0x06200320]
@@ -6412,6 +7118,18 @@
 	{
 	  q orientation = 0,1,0,-5.96046e-008;
 	  p position = -2.94042,0,1.44919,0xf5581c08;
+	}
+}
+[t:bush_des_02,n:0x062001a2]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.461749,0,0.887011;
+	  p position = -2.3022,-3.99028,-1.92064,0xfd246d51;
 	}
 }
 [t:bush_des_02,n:0x062001a0]
@@ -6436,6 +7154,29 @@
 	{
 	  q orientation = 0,0.207911,0,-0.978148;
 	  p position = -0.423918,0,1.52015,0x39368cf5;
+	}
+}
+[t:basket_des_02,n:0x0620004e]
+{
+	[placement]
+	{
+	  p position = 0.354202,-5.66774,-5.28169,0xc3ebc651;
+	}
+}
+[t:basket_des_01,n:0x06200051]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,0;
+	  p position = -1.09647,-5.94838,-2.81012,0xc3ebc651;
+	}
+}
+[t:basket_des_01,n:0x06200052]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,0;
+	  p position = -0.695648,-5.82067,-3.65006,0xc3ebc651;
 	}
 }
 [t:basket_des_01,n:0x0620019a]
@@ -7588,19 +8329,7 @@
 	  p position = 1.25809,-6,-1.47765,0xb0b798e7;
 	}
 }
-[t:bush_des_05,n:0x062001ee]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 0.80116;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.725374,0,0.688355;
-	  p position = -2.40907,-12,-3.68922,0x2bec4dd8;
-	}
-}
-[t:bush_des_02,n:0x0620024c]
+[t:tumbleweed_des_01,n:0x0620011d]
 {
 	[aspect]
 	{
@@ -7608,8 +8337,80 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.566406,0,-0.824126;
-	  p position = 3.67329,11.9874,3.95603,0x2bec4dd8;
+	  q orientation = 0,0.866025,0,-0.5;
+	  p position = -1.63224,-0.191351,-0.382705,0x1a471165;
+	}
+}
+[t:tree_des_dead_03,n:0x062001e0]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.350207,0,0.936672;
+	  p position = -2.22407,-0.999996,-2.71395,0x1a471165;
+	}
+}
+[t:tree_des_dead_03,n:0x062001e1]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.970296,0,0.241922;
+	  p position = -3.87772,-0.696148,-1.39229,0x1a471165;
+	}
+}
+[t:tree_des_dead_03,n:0x062001e7]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.968148,0,-0.25038;
+	  p position = -1.3643,0.630108,3.46476,0x1a471165;
+	}
+}
+[t:tree_des_dead_03,n:0x062001e2]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.241922,0,0.970296;
+	  p position = -3.56894,1,2.95837,0x599dcd62;
+	}
+}
+[t:tree_des_dead_03,n:0x062001e3]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.622515,0,0.782608;
+	  p position = -1.30972,1,3.59989,0x599dcd62;
+	}
+}
+[t:tree_des_dead_03,n:0x062001e6]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.953717,0,-0.300706;
+	  p position = -3.67837,0,0.447304,0xef341959;
 	}
 }
 [t:bush_des_05,n:0x062001ed]
@@ -7646,6 +8447,30 @@
 	{
 	  q orientation = 0,0.484809,0,-0.87462;
 	  p position = -3.38418,0,-2.83629,0x431cd4d8;
+	}
+}
+[t:bush_des_05,n:0x062001ee]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.80116;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.725374,0,0.688355;
+	  p position = -2.40907,-12,-3.68922,0x2bec4dd8;
+	}
+}
+[t:bush_des_02,n:0x0620024c]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.566406,0,-0.824126;
+	  p position = 3.67329,11.9874,3.95603,0x2bec4dd8;
 	}
 }
 [t:bush_des_02,n:0x0620024b]
@@ -7706,18 +8531,6 @@
 	{
 	  q orientation = 0,0.999391,0,-0.0348997;
 	  p position = -2.8375,0,1.05927,0xf14f7287;
-	}
-}
-[t:tree_des_dead_03,n:0x062001e6]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.953717,0,-0.300706;
-	  p position = -3.67837,0,0.447304,0xef341959;
 	}
 }
 [t:tree_des_yucca,n:0x06200270]
@@ -8236,6 +9049,210 @@
 	  p position = -3.60825,0,1.80888,0x392314a4;
 	}
 }
+[t:bush_des_02,n:0x062001b2]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.95882,0,-0.284016;
+	  p position = -6.78221,-3.76678,-4.20448,0x884dedf4;
+	}
+}
+[t:bush_des_02,n:0x062001b5]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.878817,0,0.477159;
+	  p position = -5.39112,-3.95,-2.97037,0x884dedf4;
+	}
+}
+[t:bush_des_05,n:0x062001cd]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.85036;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.551937,0,-0.833886;
+	  p position = -1.45981,9.53674e-007,-2.18945,0x6484d88d;
+	}
+}
+[t:tree_des_yucca,n:0x06200335]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.97367;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.831147,0,-0.556052;
+	  p position = 0.456512,0,-3.48557,0x6484d88d;
+	}
+}
+[t:bush_des_03,n:0x06200260]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.85354;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.927184,0,0.374607;
+	  p position = -2.05657,0,3.2754,0x9966f039;
+	}
+}
+[t:bush_des_03,n:0x06200261]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.39958;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.113203,0,0.993572;
+	  p position = 0.446192,0,3.16549,0x9966f039;
+	}
+}
+[t:bush_des_03,n:0x06200262]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.0858;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.909961,0,-0.414693;
+	  p position = 1.07454,0,2.01049,0x9966f039;
+	}
+}
+[t:bush_des_03,n:0x06200263]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.00976;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0348992,0,-0.999391;
+	  p position = -1.17757,0,1.79836,0x9966f039;
+	}
+}
+[t:bush_des_03,n:0x06200266]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.33847;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.216439,0,-0.976296;
+	  p position = -3.58533,9.53674e-007,-1.19105,0x9966f039;
+	}
+}
+[t:bush_des_02,n:0x062001b7]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.948324,0,0.317305;
+	  p position = 1.10907,2,3.9198,0x85740f7a;
+	}
+}
+[t:bush_des_02,n:0x062001b8]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.608761,0,0.793353;
+	  p position = 2.57049,2,3.60626,0x85740f7a;
+	}
+}
+[t:bush_des_02,n:0x062001b6]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.317304,0,-0.948324;
+	  p position = -3.2611,2,3.80343,0x00575fc0;
+	}
+}
+[t:bush_des_02,n:0x062001b9]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0261767,0,-0.999657;
+	  p position = -1.59023,2,3.66471,0x00575fc0;
+	}
+}
+[t:bush_des_03,n:0x06200264]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.11481;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.99863,0,0.0523359;
+	  p position = -3.71375,9.53674e-007,1.71073,0x41bec363;
+	}
+}
+[t:bush_des_03,n:0x06200268]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.99034;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.681998,0,-0.731354;
+	  p position = 3.26126,-9.53674e-007,0.267087,0x41bec363;
+	}
+}
+[t:bush_des_03,n:0x06200265]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.820739;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.999848,0,0.0174523;
+	  p position = 1.60141,0,-1.81137,0x46da032b;
+	}
+}
+[t:bush_des_02,n:0x062001a1]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0610483,0,-0.998135;
+	  p position = -5.7256,-3.95,-1.94467,0x3c54a79a;
+	}
+}
 [t:aloe_des_01,n:0x06200232]
 {
 	[aspect]
@@ -8270,786 +9287,6 @@
 	{
 	  q orientation = 0,0.333807,0,-0.942642;
 	  p position = 2.54738,3.8147e-006,-1.67269,0xe770d76a;
-	}
-}
-[t:seaweed_glb_03,n:0x06200014]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.961262,0,-0.275637;
-	  p position = -2.69027,-13.1673,-53.3852,0xc75cd270;
-	}
-}
-[t:grass_sea_02,n:0x0620005e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.669131,0,0.743145;
-	  p position = -4.36632,-13.2721,-57.3994,0xc75cd270;
-	}
-}
-[t:grass_sea_03,n:0x06200222]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.936672,0,-0.350208;
-	  p position = -4.29725,-0.156734,-2.5245,0xcda3328b;
-	}
-}
-[t:aloe_des_01,n:0x06200187]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.5,0,-0.866026;
-	  p position = -2.4191,-0.0872841,3.08483,0x4a5fa015;
-	}
-}
-[t:aloe_des_01,n:0x06200188]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.034899,0,-0.999391;
-	  p position = -3.6905,-0.0935478,3.53619,0x4a5fa015;
-	}
-}
-[t:grass_sea_04,n:0x0620020c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.891006,0,-0.453991;
-	  p position = -10.8618,-0.0870361,3.06675,0x0af8a878;
-	}
-}
-[t:seaweed_glb_03,n:0x0620000b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.75471,0,0.656059;
-	  p position = -6.59546,-13.2848,-52.1747,0x1914c3d9;
-	}
-}
-[t:grass_sea_05,n:0x0620001a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.522499,0,0.85264;
-	  p position = -8.68815,-13.75,-36.229,0x1914c3d9;
-	}
-}
-[t:grass_sea_05,n:0x0620001b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.469471,0,-0.882948;
-	  p position = -14.5862,-13.2879,-33.608,0x1914c3d9;
-	}
-}
-[t:grass_sea_05,n:0x0620003c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.0348998,0,-0.99939;
-	  p position = 3.58295,-13.75,-36.1436,0x1914c3d9;
-	}
-}
-[t:grass_sea_05,n:0x0620003f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.529919,0,-0.848048;
-	  p position = -14.8021,-13.7345,-37.0134,0x1914c3d9;
-	}
-}
-[t:grass_sea_02,n:0x06200043]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.939693,0,-0.34202;
-	  p position = -12.9596,-13.1664,-47.8191,0x1914c3d9;
-	}
-}
-[t:aloe_des_01,n:0x06200189]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.777146,0,0.62932;
-	  p position = -2.49235,-13.2465,-59.5229,0x1914c3d9;
-	}
-}
-[t:grass_sea_04,n:0x0620021b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.566407,0,0.824126;
-	  p position = -1.76104,-13.2813,-46.5079,0x1914c3d9;
-	}
-}
-[t:grass_sea_04,n:0x0620021c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.515038,0,-0.857167;
-	  p position = -16.0651,-13.3278,-44.7024,0x1914c3d9;
-	}
-}
-[t:grass_sea_04,n:0x0620021d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.67559,0,-0.737278;
-	  p position = -10.8803,-13.2636,-44.2654,0x1914c3d9;
-	}
-}
-[t:grass_sea_04,n:0x0620021e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.997564,0,0.0697563;
-	  p position = -4.61281,-13.2654,-45.1654,0x1914c3d9;
-	}
-}
-[t:grass_sea_04,n:0x0620021f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.92388,0,0.382683;
-	  p position = -6.95639,-13.2153,-45.7439,0x1914c3d9;
-	}
-}
-[t:seaweed_glb_03,n:0x06200008]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.507538,0,-0.861629;
-	  p position = -16.7537,-13.2498,-49.0169,0xf23e61eb;
-	}
-}
-[t:seaweed_glb_03,n:0x0620000a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.2377,0,0.971339;
-	  p position = -15.9018,-13.2525,-57.3702,0xf23e61eb;
-	}
-}
-[t:grass_sea_05,n:0x06200017]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.838671,0,0.544639;
-	  p position = -8.45071,-13.5226,-33.6724,0xf23e61eb;
-	}
-}
-[t:grass_sea_05,n:0x06200018]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.258819,0,0.965926;
-	  p position = -10.091,-13.5143,-34.4554,0xf23e61eb;
-	}
-}
-[t:grass_sea_05,n:0x06200036]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.788011,0,-0.615662;
-	  p position = -2.88294,-13.2,-31.8432,0xf23e61eb;
-	}
-}
-[t:grass_sea_05,n:0x06200037]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.927184,0,-0.374607;
-	  p position = -16.2855,-13.2,-31.716,0xf23e61eb;
-	}
-}
-[t:grass_sea_02,n:0x06200041]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0610485,0,0.998135;
-	  p position = -15.6492,-13.3877,-41.102,0xf23e61eb;
-	}
-}
-[t:grass_sea_02,n:0x06200042]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.948324,0,-0.317305;
-	  p position = -3.8608,-13.2213,-45.2781,0xf23e61eb;
-	}
-}
-[t:aloe_des_01,n:0x06200177]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.956305,0,0.292372;
-	  p position = -18.3075,-13.2,-31.7953,0xf23e61eb;
-	}
-}
-[t:aloe_des_01,n:0x06200179]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0871554,0,-0.996195;
-	  p position = 3.73326,-13.4529,-34.4618,0xf23e61eb;
-	}
-}
-[t:aloe_des_01,n:0x0620017a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.793353,0,0.608761;
-	  p position = 2.12804,-13.2151,-32.9525,0xf23e61eb;
-	}
-}
-[t:aloe_des_01,n:0x0620017b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.923879,0,-0.382684;
-	  p position = 1.80968,-13.4728,-34.5697,0xf23e61eb;
-	}
-}
-[t:aloe_des_01,n:0x06200186]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.945519,0,0.325568;
-	  p position = -3.15868,-13.75,-38.8573,0xf23e61eb;
-	}
-}
-[t:grass_sea_04,n:0x06200220]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.422618,0,0.906308;
-	  p position = -7.98682,-13.3938,-44.206,0xf23e61eb;
-	}
-}
-[t:grass_sea_03,n:0x06200221]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.939693,0,0.34202;
-	  p position = -6.84131,-13.2664,-53.7139,0xf23e61eb;
-	}
-}
-[t:grass_sea_05,n:0x0620003a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.991445,0,0.130526;
-	  p position = 0.0814991,-13.5819,-35.2621,0xb397c5a0;
-	}
-}
-[t:grass_sea_05,n:0x0620003b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.936672,0,0.350207;
-	  p position = -7.26476,-13.75,-36.5432,0xb397c5a0;
-	}
-}
-[t:grass_sea_05,n:0x0620003d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0958451,0,-0.995396;
-	  p position = -12.9786,-13.3926,-34.1878,0xb397c5a0;
-	}
-}
-[t:grass_sea_02,n:0x06200044]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.681998,0,0.731354;
-	  p position = -18.0145,-13.2608,-46.8725,0xb397c5a0;
-	}
-}
-[t:aloe_des_01,n:0x06200170]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.67559,0,0.737277;
-	  p position = -5.96333,-13.6895,-36.0879,0xb397c5a0;
-	}
-}
-[t:grass_sea_04,n:0x0620020f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.224952,0,-0.97437;
-	  p position = -6.1375,-13.2686,-54.1445,0xb397c5a0;
-	}
-}
-[t:grass_sea_04,n:0x0620021a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.165047,0,-0.986285;
-	  p position = -7.98731,-13.2255,-45.3193,0xb397c5a0;
-	}
-}
-[t:grass_sea_05,n:0x06200019]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.999048,0,0.0436192;
-	  p position = 0.0574121,1.90735e-006,-0.0866127,0xf5bd44d7;
-	}
-}
-[t:grass_sea_05,n:0x06200038]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.989016,0,-0.14781;
-	  p position = 0.157677,-3.8147e-006,0.678535,0xd6a0ba1c;
-	}
-}
-[t:aloe_des_01,n:0x06200171]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.948324,0,0.317304;
-	  p position = -1.97241,0,-0.783133,0x5de01e2e;
-	}
-}
-[t:cattail_grs_01,n:0x0620047e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.79432;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = 1.96677,0,-0.462524,0x5de01e2e;
-	}
-}
-[t:cattail_grs_01,n:0x0620047f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 2.04325;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.920357,0,0.391079;
-	  p position = 0.842756,0,-0.859131,0x5de01e2e;
-	}
-}
-[t:grass_sea_05,n:0x06200035]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.406737,0,0.913545;
-	  p position = 2.81784,0,1.13589,0xb62c3109;
-	}
-}
-[t:cattail_grs_01,n:0x0620047b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 2.12921;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.6389,0,-0.76929;
-	  p position = 3.02401,0,2.96456,0x7f9e0415;
-	}
-}
-[t:aloe_des_01,n:0x0620022d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.984808,0,0.173648;
-	  p position = -1.27147,0,-1.67445,0xd8bbd4ba;
-	}
-}
-[t:bush_des_06,n:0x06200098]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.803857,0,0.594823;
-	  p position = -2.41384,0,1.61036,0x3646cada;
-	}
-}
-[t:bush_des_06,n:0x06200095]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.996195,0,0.0871556;
-	  p position = 1.71942,0,0.428381,0xb5452232;
-	}
-}
-[t:bush_des_06,n:0x06200099]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.848048,0,0.529919;
-	  p position = 1.30331,0,-1.6359,0xb5452232;
-	}
-}
-[t:bush_des_06,n:0x0620009a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0871558,0,0.996195;
-	  p position = 0.985622,0,-0.395288,0xb5452232;
-	}
-}
-[t:aloe_des_01,n:0x06200176]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.989016,0,-0.14781;
-	  p position = -1.92766,0,0.232283,0x7b796aba;
-	}
-}
-[t:cattail_grs_01,n:0x06200475]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 2.23996;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.159782,0,0.987152;
-	  p position = -3.63033,0,-3.2155,0x3c53aa36;
-	}
-}
-[t:cattail_grs_01,n:0x06200476]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.71084;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.295467,0,-0.955353;
-	  p position = -2.40551,0,-3.77551,0x3c53aa36;
-	}
-}
-[t:bush_des_06,n:0x06200096]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.782608,0,0.622515;
-	  p position = 3.43875,0,-3.02869,0x21d44eb8;
-	}
-}
-[t:aloe_des_01,n:0x06200161]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.999048,0,-0.0436195;
-	  p position = 2.24201,0,-0.634811,0x21d44eb8;
-	}
-}
-[t:aloe_des_01,n:0x06200178]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.981627,0,0.190809;
-	  p position = -0.689844,3.8147e-006,-0.499622,0x6a979879;
-	}
-}
-[t:bush_sea_06,n:0x06200064]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0348995,0,0.999391;
-	  p position = -1.12576,-3.95906,-4.83364,0xa18b4c30;
-	}
-}
-[t:bush_sea_06,n:0x06200065]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.961262,0,0.275637;
-	  p position = 3.34956,-4,-2.81071,0xa18b4c30;
-	}
-}
-[t:bush_sea_06,n:0x06200066]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.241922,0,0.970296;
-	  p position = -0.00658417,4,0.0102234,0xa18b4c30;
-	}
-}
-[t:bush_sea_08,n:0x06200076]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0697562,0,-0.997564;
-	  p position = -1.08265,0,-0.249922,0x9361f211;
-	}
-}
-[t:aloe_des_01,n:0x06200162]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.989016,0,-0.14781;
-	  p position = 3.71023,1.90735e-006,-0.00488281,0x9361f211;
-	}
-}
-[t:aloe_des_01,n:0x0620017e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.121869,0,0.992546;
-	  p position = 1.72195,0,-0.972956,0x9361f211;
-	}
-}
-[t:aloe_des_01,n:0x0620017f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.819152,0,-0.573577;
-	  p position = 3.32487,1.90735e-006,-1.26392,0x9361f211;
 	}
 }
 [t:bush_sea_08,n:0x06200077]
@@ -9328,6 +9565,222 @@
 	  p position = -1.2839,-0.851027,-0.295685,0x68206ea7;
 	}
 }
+[t:bush_sea_06,n:0x06200064]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0348995,0,0.999391;
+	  p position = -1.12576,-3.95906,-4.83364,0xa18b4c30;
+	}
+}
+[t:bush_sea_06,n:0x06200065]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.961262,0,0.275637;
+	  p position = 3.34956,-4,-2.81071,0xa18b4c30;
+	}
+}
+[t:bush_sea_06,n:0x06200066]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.241922,0,0.970296;
+	  p position = -0.00658417,4,0.0102234,0xa18b4c30;
+	}
+}
+[t:bush_sea_08,n:0x06200076]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0697562,0,-0.997564;
+	  p position = -1.08265,0,-0.249922,0x9361f211;
+	}
+}
+[t:aloe_des_01,n:0x06200162]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.989016,0,-0.14781;
+	  p position = 3.71023,1.90735e-006,-0.00488281,0x9361f211;
+	}
+}
+[t:aloe_des_01,n:0x0620017e]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.121869,0,0.992546;
+	  p position = 1.72195,0,-0.972956,0x9361f211;
+	}
+}
+[t:aloe_des_01,n:0x0620017f]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.819152,0,-0.573577;
+	  p position = 3.32487,1.90735e-006,-1.26392,0x9361f211;
+	}
+}
+[t:bush_des_06,n:0x06200096]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.782608,0,0.622515;
+	  p position = 3.43875,0,-3.02869,0x21d44eb8;
+	}
+}
+[t:aloe_des_01,n:0x06200161]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.999048,0,-0.0436195;
+	  p position = 2.24201,0,-0.634811,0x21d44eb8;
+	}
+}
+[t:cattail_grs_01,n:0x06200475]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 2.23996;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.159782,0,0.987152;
+	  p position = -3.63033,0,-3.2155,0x3c53aa36;
+	}
+}
+[t:cattail_grs_01,n:0x06200476]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.71084;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.295467,0,-0.955353;
+	  p position = -2.40551,0,-3.77551,0x3c53aa36;
+	}
+}
+[t:aloe_des_01,n:0x06200178]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.981627,0,0.190809;
+	  p position = -0.689844,3.8147e-006,-0.499622,0x6a979879;
+	}
+}
+[t:aloe_des_01,n:0x0620022d]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.984808,0,0.173648;
+	  p position = -1.27147,0,-1.67445,0xd8bbd4ba;
+	}
+}
+[t:aloe_des_01,n:0x06200176]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.989016,0,-0.14781;
+	  p position = -1.92766,0,0.232283,0x7b796aba;
+	}
+}
+[t:bush_des_06,n:0x06200095]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.996195,0,0.0871556;
+	  p position = 1.71942,0,0.428381,0xb5452232;
+	}
+}
+[t:bush_des_06,n:0x06200099]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.848048,0,0.529919;
+	  p position = 1.30331,0,-1.6359,0xb5452232;
+	}
+}
+[t:bush_des_06,n:0x0620009a]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0871558,0,0.996195;
+	  p position = 0.985622,0,-0.395288,0xb5452232;
+	}
+}
+[t:bush_des_06,n:0x06200098]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 1.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.803857,0,0.594823;
+	  p position = -2.41384,0,1.61036,0x3646cada;
+	}
+}
 [t:bush_des_06,n:0x06200097]
 {
 	[aspect]
@@ -9448,14 +9901,6 @@
 	  p position = 0.752468,11.8925,3.47636,0xfbc78034;
 	}
 }
-[t:bed_glb_fort_01,n:0x062001fc]
-{
-	[placement]
-	{
-	  q orientation = 0,0.923879,0,0.382685;
-	  p position = -1.67131,0,0.67868,0x4be88bcb;
-	}
-}
 [t:basket_des_01,n:0x06200058]
 {
 	[placement]
@@ -9563,7 +10008,19 @@
 	  p position = 0.242903,1.95,1.40144,0x76e448e1;
 	}
 }
-[t:bush_des_02,n:0x062000e4]
+[t:cattail_grs_01,n:0x0620047b]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 2.12921;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.6389,0,-0.76929;
+	  p position = 3.02401,0,2.96456,0x7f9e0415;
+	}
+}
+[t:grass_sea_05,n:0x06200038]
 {
 	[aspect]
 	{
@@ -9571,23 +10028,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,-0.34202,0,0.939693;
-	  p position = 0.465443,4,-2.46444,0x4840b1f6;
+	  q orientation = 0,0.989016,0,-0.14781;
+	  p position = 0.157677,-3.8147e-006,0.678535,0xd6a0ba1c;
 	}
 }
-[t:tree_des_yucca,n:0x062002f6]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.33598;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.258819,0,0.965926;
-	  p position = 1.0475,4,3.2925,0x4840b1f6;
-	}
-}
-[t:bush_des_02,n:0x062000e7]
+[t:grass_sea_05,n:0x06200035]
 {
 	[aspect]
 	{
@@ -9595,11 +10040,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.956305,0,-0.292372;
-	  p position = -0.269267,-7.97582,-3.0527,0x07f6a7b7;
+	  q orientation = 0,0.406737,0,0.913545;
+	  p position = 2.81784,0,1.13589,0xb62c3109;
 	}
 }
-[t:bush_des_02,n:0x062000e8]
+[t:grass_sea_05,n:0x06200019]
 {
 	[aspect]
 	{
@@ -9607,125 +10052,8 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.861629,0,-0.507538;
-	  p position = 1.39023,-7.88703,-2.83378,0x07f6a7b7;
-	}
-}
-[t:basket_des_01,n:0x0620031b]
-{
-	[placement]
-	{
-	  p position = 2.23833,4,0.373428,0x81cfcb06;
-	}
-}
-[t:basket_des_02,n:0x0620031c]
-{
-	[placement]
-	{
-	  q orientation = 0,-0.382683,0,0.92388;
-	  p position = 1.42418,4,0.200623,0x81cfcb06;
-	}
-}
-[t:basket_glb_01,n:0x0620031d]
-{
-	[placement]
-	{
-	  q orientation = 0,0.382683,0,0.92388;
-	  p position = 2.85631,4,0.0791397,0x81cfcb06;
-	}
-}
-[t:basket_glb_02,n:0x0620031e]
-{
-	[placement]
-	{
-	  p position = 0.698746,4,0.0106354,0x81cfcb06;
-	}
-}
-[t:basket_glb_02,n:0x0620031f]
-{
-	[placement]
-	{
-	  q orientation = 0,-0.382683,0,0.92388;
-	  p position = -0.0989437,4,0.0695648,0x81cfcb06;
-	}
-}
-[t:tumbleweed_des_01,n:0x06200119]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.85264,0,0.522498;
-	  p position = -0.306355,-6,-0.889408,0xf829ec56;
-	}
-}
-[t:bench_csl_broken_01,n:0x06200318]
-{
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -3.07234,-5.88034,-0.259552,0xf829ec56;
-	}
-}
-[t:lamp_csl_02,n:0x06200323]
-{
-	[light_flicker_lightweight]
-	{
-	  x siege_light = 0x371BF5F2;
-	}
-	[placement]
-	{
-	  p position = 0.851788,-6,-1.1253,0xf829ec56;
-	}
-}
-[t:bush_des_02,n:0x062001a2]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.461749,0,0.887011;
-	  p position = -2.3022,-3.99028,-1.92064,0xfd246d51;
-	}
-}
-[t:bush_des_02,n:0x062001a1]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0610483,0,-0.998135;
-	  p position = -5.7256,-3.95,-1.94467,0x3c54a79a;
-	}
-}
-[t:bed_glb_fort_01,n:0x06200309]
-{
-	[placement]
-	{
-	  q orientation = 0,0.923879,0,0.382684;
-	  p position = -0.279081,-5.84867,-4.51698,0xe7118c30;
-	}
-}
-[t:torch_glb_stick,n:0x06200723]
-{
-	[placement]
-	{
-	  q orientation = 0,0.707107,0,0.707107;
-	  p position = 3.58615,-7.71496,-1.38807,0x0df614d0;
-	}
-}
-[t:torch_glb_stick,n:0x06200724]
-{
-	[placement]
-	{
-	  q orientation = 0,0.707107,0,0.707107;
-	  p position = -1.59443,-4.30751,-1.77121,0x0df614d0;
+	  q orientation = 0,0.999048,0,0.0436192;
+	  p position = 0.0574121,1.90735e-006,-0.0866127,0xf5bd44d7;
 	}
 }
 [t:aloe_des_01,n:0x0620022e]
@@ -9740,19 +10068,15 @@
 	  p position = -1.96008,3.8147e-006,-0.677851,0x522ec6e4;
 	}
 }
-[t:grass_sea_05,n:0x0620001d]
+[t:bed_glb_fort_01,n:0x062001fc]
 {
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
 	[placement]
 	{
-	  q orientation = 0,0.760405,0,-0.649448;
-	  p position = 3.06345,-1.90735e-006,0.545027,0xbf27a348;
+	  q orientation = 0,0.923879,0,0.382685;
+	  p position = -1.67131,0,0.67868,0x4be88bcb;
 	}
 }
-[t:aloe_des_01,n:0x0620022a]
+[t:bush_des_06,n:0x0620008d]
 {
 	[aspect]
 	{
@@ -9760,11 +10084,11 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.760406,0,-0.649448;
-	  p position = 1.2647,0,0.474617,0xbf27a348;
+	  q orientation = 0,0.99863,0,0.0523359;
+	  p position = -2.97107,0,0.404665,0x678f73c6;
 	}
 }
-[t:aloe_des_01,n:0x0620022b]
+[t:grass_sea_02,n:0x06200049]
 {
 	[aspect]
 	{
@@ -9772,332 +10096,8 @@
 	}
 	[placement]
 	{
-	  q orientation = 0,0.95882,0,0.284015;
-	  p position = -0.505602,0,1.83323,0xbf27a348;
-	}
-}
-[t:aloe_des_01,n:0x0620022c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.999962,0,0.00872632;
-	  p position = 1.10923,-3.8147e-006,1.89652,0xbf27a348;
-	}
-}
-[t:grass_sea_05,n:0x0620001e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.777146,0,-0.629321;
-	  p position = -3.35603,0,0.01264,0x268d8f87;
-	}
-}
-[t:grass_sea_05,n:0x06200039]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.700909,0,-0.713251;
-	  p position = 0.494411,0,1.66243,0x455c2e8d;
-	}
-}
-[t:grass_sea_04,n:0x06200025]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.507538,0,-0.861629;
-	  p position = 1.91896,-1.90735e-006,-1.81361,0xc25c5365;
-	}
-}
-[t:grass_sea_01,n:0x06200023]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.71325,0,-0.700909;
-	  p position = 3.13736,1.90735e-006,-0.846343,0x5120bde5;
-	}
-}
-[t:grass_sea_04,n:0x06200024]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.615661,0,-0.788011;
-	  p position = 1.23331,0,0.0242214,0x5120bde5;
-	}
-}
-[t:aloe_des_01,n:0x0620023a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.507538,0,0.861629;
-	  p position = -0.980057,0,0.484596,0x42ac3ba6;
-	}
-}
-[t:grass_sea_04,n:0x06200027]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.366501,0,-0.930418;
-	  p position = 2.68979,0,0.0365,0xab1e6e3a;
-	}
-}
-[t:grass_sea_04,n:0x06200028]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0958458,0,0.995396;
-	  p position = 1.90687,-1.90735e-006,-0.99585,0x37198ed2;
-	}
-}
-[t:grass_sea_02,n:0x0620005f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.989016,0,-0.14781;
-	  p position = -1.17132,0,-0.84906,0x3c4d05a8;
-	}
-}
-[t:grass_sea_03,n:0x06200224]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.446198,0,-0.894935;
-	  p position = 0.28841,0,1.95991,0x3c4d05a8;
-	}
-}
-[t:seaweed_glb_03,n:0x0620000c]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.275637,0,-0.961262;
-	  p position = -17.9101,-13.2448,-59.275,0xed7a8088;
-	}
-}
-[t:seaweed_glb_03,n:0x0620000d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,1,0,-1.62921e-007;
-	  p position = 3.29734,-13.2326,-47.6586,0xed7a8088;
-	}
-}
-[t:grass_sea_05,n:0x0620001f]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.994522,0,-0.104529;
-	  p position = -14.4274,-13.2641,-33.4407,0xed7a8088;
-	}
-}
-[t:grass_sea_05,n:0x06200020]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.987688,0,-0.156435;
-	  p position = -5.30437,-13.6031,-34.7479,0xed7a8088;
-	}
-}
-[t:grass_sea_04,n:0x06200021]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.622515,0,0.782608;
-	  p position = 2.81513,-13.2,-31.8913,0xed7a8088;
-	}
-}
-[t:grass_sea_05,n:0x0620003e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.608761,0,-0.793353;
-	  p position = -17.1839,-13.2,-31.9524,0xed7a8088;
-	}
-}
-[t:grass_sea_02,n:0x06200045]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0261767,0,-0.999657;
-	  p position = -16.9917,-13.3656,-43.116,0xed7a8088;
-	}
-}
-[t:grass_sea_02,n:0x06200046]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.906308,0,0.422618;
-	  p position = -6.53918,-13.3367,-43.5292,0xed7a8088;
-	}
-}
-[t:grass_sea_04,n:0x0620020b]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.275637,0,0.961262;
-	  p position = 1.08473,-13.2369,-56.7511,0xed7a8088;
-	}
-}
-[t:grass_sea_04,n:0x0620020e]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.906308,0,0.422618;
-	  p position = -14.6208,-13.2199,-47.3542,0xed7a8088;
-	}
-}
-[t:grass_sea_04,n:0x06200210]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.777146,0,0.62932;
-	  p position = -13.7144,-13.1742,-52.8361,0xed7a8088;
-	}
-}
-[t:bush_sea_06,n:0x06200068]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.422618,0,0.906308;
-	  p position = 1.84284,0,3.80815,0xc7ee1960;
-	}
-}
-[t:bush_sea_06,n:0x06200069]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.422618,0,0.906308;
-	  p position = 2.83202,0,-1.66466,0xc7ee1960;
-	}
-}
-[t:bush_sea_08,n:0x0620006a]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.688354,0,-0.725375;
-	  p position = -1.51294,1.90735e-006,0.850281,0xc7ee1960;
-	}
-}
-[t:aloe_des_01,n:0x0620016d]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.551937,0,-0.833886;
-	  p position = -3.46243,0,-1.12751,0x2516fd52;
-	}
-}
-[t:tree_sea_cliff_02,n:0x06200254]
-{
-	[aspect]
-	{
-	  f scale_multiplier = 1.5;
-	}
-	[placement]
-	{
-	  q orientation = 0,0.951728,0,-0.306942;
-	  p position = -1.16518,-0.30101,0.0517139,0xff87abc9;
+	  q orientation = 0,-0.573577,0,-0.819152;
+	  p position = -3.2433,-0.0984344,3.88733,0x3a02c232;
 	}
 }
 [t:bush_des_05,n:0x06200378]

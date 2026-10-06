@@ -56,6 +56,30 @@
 	  p position = 3.53316,0,1.96251,0xb7527ba1;
 	}
 }
+[t:cmd_ai_c_patrol,n:0x062006d3]
+{
+	[cmd_ai_dojob]
+	{
+	  x next_scid = 0x062006D4;
+	}
+	[placement]
+	{
+	  p position = 1.20712,0,0.0497875,0x04f50ef2;
+	}
+}
+[t:cmd_camera_command,n:0x0620067f]
+{
+	[cmd_camera_command]
+	{
+	  f duration = 4.25;
+	  x next_scid = 0x06200483;
+	}
+	[placement]
+	{
+	  q orientation = 0.00329269,0.986156,-0.164612,0.0197258;
+	  p position = -3.63482,13.8403,-3.58423,0x29b4dad4;
+	}
+}
 [t:cmd_ai_c_patrol,n:0x06200761]
 {
 	[cmd_ai_dojob]
@@ -130,44 +154,6 @@
 	  p position = -1.54563,13.6062,0.987153,0x7bf73c1a;
 	}
 }
-[t:cmd_camera_command,n:0x0620067f]
-{
-	[cmd_camera_command]
-	{
-	  f duration = 4.25;
-	  x next_scid = 0x06200483;
-	}
-	[placement]
-	{
-	  q orientation = 0.00329269,0.986156,-0.164612,0.0197258;
-	  p position = -3.63482,13.8403,-3.58423,0x29b4dad4;
-	}
-}
-[t:cmd_ai_c_patrol,n:0x062006d3]
-{
-	[cmd_ai_dojob]
-	{
-	  x next_scid = 0x062006D4;
-	}
-	[placement]
-	{
-	  p position = 1.20712,0,0.0497875,0x04f50ef2;
-	}
-}
-[t:cmd_camera_command,n:0x06200483]
-{
-	[cmd_camera_command]
-	{
-	  f duration = 1.5;
-	  x next_scid = 0x06200684;
-		order = cor_snap;
-	}
-	[placement]
-	{
-	  q orientation = -0.0187368,0.937835,-0.342764,-0.0512657;
-	  p position = -0.279106,-0.862577,0.258328,0xea325675;
-	}
-}
 [t:cmd_camera_command,n:0x06200482]
 {
 	[cmd_camera_command]
@@ -192,6 +178,13 @@
 	{
 	  q orientation = 0.0123284,0.986586,-0.0894297,0.136007;
 	  p position = 1.45213,-4.42328,-1.67957,0xdba02f6a;
+	}
+}
+[t:screen_fade,n:0x06200313]
+{
+	[placement]
+	{
+	  p position = 0.482659,-0.280712,3.83983,0x7e309c28;
 	}
 }
 [t:cmd_animation_command,n:0x06200075]
@@ -334,20 +327,6 @@
 	  p position = -0.660012,15.4763,-0.748977,0x0241733a;
 	}
 }
-[t:cmd_camera_command,n:0x0620067e]
-{
-	[cmd_camera_command]
-	{
-	  f duration = 12;
-	  x next_scid = 0x06200483;
-		order = cor_end_spline;
-	}
-	[placement]
-	{
-	  q orientation = 0.15449,0.40635,-0.0699194,0.897844;
-	  p position = 1.38157,17.5114,-1.69317,0x678f73c6;
-	}
-}
 [t:cmd_ai_c_patrol,n:0x062006ce]
 {
 	[cmd_ai_dojob]
@@ -379,6 +358,20 @@
 	[placement]
 	{
 	  p position = -0.178234,-3.8147e-006,1.16607,0xdaecd05f;
+	}
+}
+[t:cmd_camera_command,n:0x06200483]
+{
+	[cmd_camera_command]
+	{
+	  f duration = 1.5;
+	  x next_scid = 0x06200684;
+		order = cor_snap;
+	}
+	[placement]
+	{
+	  q orientation = -0.0187368,0.937835,-0.342764,-0.0512657;
+	  p position = -0.279106,-0.862577,0.258328,0xea325675;
 	}
 }
 [t:cmd_animation_command,n:0x0620004f]
@@ -463,17 +456,6 @@
 	  p position = -1.16143,0,-1.98698,0x8376ab37;
 	}
 }
-[t:cmd_ai_c_patrol,n:0x062006d4]
-{
-	[cmd_ai_dojob]
-	{
-	  x next_scid = 0x062006D3;
-	}
-	[placement]
-	{
-	  p position = -1.82881,0,-0.0237646,0x14686970;
-	}
-}
 [t:cmd_ai_c_patrol,n:0x062006d2]
 {
 	[cmd_ai_dojob]
@@ -497,11 +479,29 @@
 	  p position = 3.4503,0,1.82738,0xd42f6851;
 	}
 }
-[t:screen_fade,n:0x06200313]
+[t:cmd_ai_c_patrol,n:0x062006d4]
 {
+	[cmd_ai_dojob]
+	{
+	  x next_scid = 0x062006D3;
+	}
 	[placement]
 	{
-	  p position = 0.482659,-0.280712,3.83983,0x7e309c28;
+	  p position = -1.82881,0,-0.0237646,0x14686970;
+	}
+}
+[t:cmd_camera_command,n:0x0620067e]
+{
+	[cmd_camera_command]
+	{
+	  f duration = 12;
+	  x next_scid = 0x06200483;
+		order = cor_end_spline;
+	}
+	[placement]
+	{
+	  q orientation = 0.15449,0.40635,-0.0699194,0.897844;
+	  p position = 1.38157,17.5114,-1.69317,0x678f73c6;
 	}
 }
 [t:cmd_ai_c_patrol,n:0x062004f2]

@@ -12,6 +12,18 @@
 	  f max_repeat_rate = 12;
 	}
 }
+[t:emt_sound,n:0x06200307]
+{
+	[placement]
+	{
+	  p position = 1.20385,0,-0.680374,0x5de01e2e;
+	}
+	[sound_emitter]
+	{
+		event_sound = "ambient_swamp";
+	  f max_repeat_rate = 12;
+	}
+}
 [t:emt_sound_act,n:0x06200299]
 {
 	[placement]
@@ -38,31 +50,6 @@
 	  b stop_instantly = true;
 	}
 }
-[t:emt_sound,n:0x06200307]
-{
-	[placement]
-	{
-	  p position = 1.20385,0,-0.680374,0x5de01e2e;
-	}
-	[sound_emitter]
-	{
-		event_sound = "ambient_swamp";
-	  f max_repeat_rate = 12;
-	}
-}
-[t:emt_sound,n:0x062004d4]
-{
-	[placement]
-	{
-	  q orientation = 0,0.707107,0,0.707107;
-	  p position = 3.98536,0,3.7246,0x7f9e0415;
-	}
-	[sound_emitter]
-	{
-		event_sound = "env_seagulls";
-	  f max_repeat_rate = 12;
-	}
-}
 [t:emt_sound,n:0x062002fd]
 {
 	[placement]
@@ -76,6 +63,19 @@
 		event_sound = "env_tavern";
 	  f max_repeat_rate = 12;
 	  b stop_instantly = true;
+	}
+}
+[t:emt_sound,n:0x062004d4]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 3.98536,0,3.7246,0x7f9e0415;
+	}
+	[sound_emitter]
+	{
+		event_sound = "env_seagulls";
+	  f max_repeat_rate = 12;
 	}
 }
 [t:emt_sound,n:0x06200305]

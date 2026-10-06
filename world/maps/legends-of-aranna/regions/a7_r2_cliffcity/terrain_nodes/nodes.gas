@@ -602,6 +602,12 @@
 		  x farguid = 0x0DCAAFC8;
 		  i id = 3;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x115586C1;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0x029de27f]
 	{
@@ -1239,6 +1245,43 @@
 		  i fardoor = 6;
 		  x farguid = 0x1BDB00E3;
 		  i id = 3;
+		}
+	}
+	[t:snode,n:0x06587d9d]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x06587D9D;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x2E1E31E5;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x764CF382;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x8B06192E;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xEAB7549E;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0x066706b6]
@@ -2660,6 +2703,37 @@
 		  i id = 5;
 		}
 	}
+	[t:snode,n:0x0e46bfec]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x0E46BFEC;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x2BA71540;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xB44FC42F;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x8E86C370;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x0e74216b]
 	{
 	  b bounds_camera = true;
@@ -3424,6 +3498,43 @@
 		  i fardoor = 2;
 		  x farguid = 0x66F0E31C;
 		  i id = 5;
+		}
+	}
+	[t:snode,n:0x115586c1]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x115586C1;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x02818875;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xEAB7549E;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x9F368C0A;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x2E1E31E5;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x116c1392]
@@ -4805,6 +4916,31 @@
 		  i fardoor = 1;
 		  x farguid = 0x9966F039;
 		  i id = 2;
+		}
+	}
+	[t:snode,n:0x17a97fcd]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x17A97FCD;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x43CD2DAC;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x6B463CAA;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0x17ff0a56]
@@ -6370,6 +6506,43 @@
 		  i id = 4;
 		}
 	}
+	[t:snode,n:0x1ca25898]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x1CA25898;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x1DCC591C;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x8B06192E;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x2E1E31E5;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x8FE8CD05;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x1cb0b32e]
 	{
 	  b bounds_camera = true;
@@ -6505,6 +6678,12 @@
 		  x farguid = 0xCD374A0C;
 		  i id = 3;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x1CA25898;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0x1df065d1]
 	{
@@ -6540,6 +6719,37 @@
 		{
 		  i fardoor = 2;
 		  x farguid = 0x05621BE8;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0x1df769b8]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x1DF769B8;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x3519B46A;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xF5CDB8DB;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x2D3E37B4;
 		  i id = 2;
 		}
 	}
@@ -6933,6 +7143,74 @@
 		{
 		  i fardoor = 2;
 		  x farguid = 0x8084B149;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0x209d174b]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x209D174B;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x3AD28EC6;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x54BED8E6;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x92D3BCB9;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0x20b68632]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x20B68632;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x6D484361;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x8AA5D6AA;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x5EB05399;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x60C455A1;
 		  i id = 2;
 		}
 	}
@@ -7867,6 +8145,43 @@
 		  i id = 1;
 		}
 	}
+	[t:snode,n:0x24ae511a]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x24AE511A;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x8AA5D6AA;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x84801252;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xA10839E7;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x2884255D;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x24d87dfc]
 	{
 	  b bounds_camera = true;
@@ -8056,6 +8371,12 @@
 		  x farguid = 0xE1231020;
 		  i id = 3;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xDE21C802;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0x258626ef]
 	{
@@ -8086,6 +8407,12 @@
 		  i fardoor = 1;
 		  x farguid = 0x1CB0B32E;
 		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x2E1E31E5;
+		  i id = 1;
 		}
 	}
 	[t:snode,n:0x25b3cd1a]
@@ -8971,6 +9298,43 @@
 		  i id = 2;
 		}
 	}
+	[t:snode,n:0x2884255d]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x2884255D;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xFE658357;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xE6522837;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x24AE511A;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xB4A4CD38;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x28b45721]
 	{
 	  b bounds_camera = true;
@@ -9799,6 +10163,43 @@
 		  i id = 8;
 		}
 	}
+	[t:snode,n:0x2ba71540]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x2BA71540;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xA10839E7;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x0E46BFEC;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x84801252;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x91CA993C;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x2baf0c3a]
 	{
 	  b bounds_camera = true;
@@ -9895,6 +10296,43 @@
 		  i fardoor = 4;
 		  x farguid = 0xF14F7287;
 		  i id = 4;
+		}
+	}
+	[t:snode,n:0x2c05a21f]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x2C05A21F;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x7D6FE441;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x91CA993C;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xE358909E;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xA10839E7;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x2c0d9436]
@@ -10376,6 +10814,37 @@
 		  i id = 3;
 		}
 	}
+	[t:snode,n:0x2d3e37b4]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x2D3E37B4;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xEE8D08EC;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x1DF769B8;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xB44FC42F;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x2da02d87]
 	{
 	  b bounds_camera = true;
@@ -10466,6 +10935,80 @@
 		  i fardoor = 2;
 		  x farguid = 0x732ED69B;
 		  i id = 6;
+		}
+	}
+	[t:snode,n:0x2dbf366f]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x2DBF366F;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xD42E0F1A;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xC94BB709;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x60C455A1;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x64EC253A;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0x2e1e31e5]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x2E1E31E5;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x258626EF;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x06587D9D;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x115586C1;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x1CA25898;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x2e2a8bac]
@@ -12404,6 +12947,43 @@
 		  i id = 3;
 		}
 	}
+	[t:snode,n:0x3519b46a]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x3519B46A;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x40D32E8A;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x1DF769B8;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xEE8D08EC;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xC63AB39B;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x3569513a]
 	{
 	  b bounds_camera = true;
@@ -12844,6 +13424,37 @@
 		  i fardoor = 4;
 		  x farguid = 0xDF41BB84;
 		  i id = 3;
+		}
+	}
+	[t:snode,n:0x368b3416]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x368B3416;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xE6522837;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x8E86C370;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x6B463CAA;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x36919d1a]
@@ -13821,6 +14432,37 @@
 		  i fardoor = 5;
 		  x farguid = 0x1B5AB828;
 		  i id = 6;
+		}
+	}
+	[t:snode,n:0x3ad28ec6]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x3AD28EC6;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xC73B43EC;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x209D174B;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xCA0DAB72;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x3b978af8]
@@ -15049,6 +15691,43 @@
 		  i id = 4;
 		}
 	}
+	[t:snode,n:0x40d32e8a]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x40D32E8A;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x8B06192E;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x3519B46A;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x764CF382;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xE358909E;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x415902c9]
 	{
 	  b bounds_camera = true;
@@ -15617,6 +16296,37 @@
 		  i fardoor = 4;
 		  x farguid = 0x0E74216B;
 		  i id = 1;
+		}
+	}
+	[t:snode,n:0x43cd2dac]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x43CD2DAC;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x74F29271;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x17A97FCD;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x8711B9DC;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0x446327c8]
@@ -19841,6 +20551,31 @@
 		  i id = 2;
 		}
 	}
+	[t:snode,n:0x54bed8e6]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x54BED8E6;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x209D174B;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x5C51FD16;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x5505ccbd]
 	{
 	  b bounds_camera = true;
@@ -21265,6 +22000,12 @@
 		  x farguid = 0xFAD68CA1;
 		  i id = 3;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x8FE8CD05;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0x5a6d6598]
 	{
@@ -21541,6 +22282,37 @@
 		  i fardoor = 2;
 		  x farguid = 0xDD1B86DE;
 		  i id = 1;
+		}
+	}
+	[t:snode,n:0x5c51fd16]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x5C51FD16;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x92D3BCB9;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x54BED8E6;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xF5CDB8DB;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x5cc2eb61]
@@ -21875,6 +22647,43 @@
 		  i id = 1;
 		}
 	}
+	[t:snode,n:0x5eb05399]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x5EB05399;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xDBD9180F;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x827A6E76;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xDE21C802;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x20B68632;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x5f21a2ff]
 	{
 	  b bounds_camera = true;
@@ -22118,6 +22927,43 @@
 		{
 		  i fardoor = 5;
 		  x farguid = 0xAA15D540;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0x60c455a1]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x60C455A1;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xF2386A30;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xFE658357;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x20B68632;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x2DBF366F;
 		  i id = 2;
 		}
 	}
@@ -22929,6 +23775,37 @@
 		  i fardoor = 7;
 		  x farguid = 0xC5865326;
 		  i id = 3;
+		}
+	}
+	[t:snode,n:0x64ec253a]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x64EC253A;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x7323B935;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xCCFE0C3D;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x2DBF366F;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0x6500397b]
@@ -24508,6 +25385,37 @@
 		  i id = 1;
 		}
 	}
+	[t:snode,n:0x6b463caa]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x6B463CAA;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x8711B9DC;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x368B3416;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x17A97FCD;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x6ba84953]
 	{
 	  b bounds_camera = true;
@@ -25127,6 +26035,12 @@
 		  i fardoor = 1;
 		  x farguid = 0x05426471;
 		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x20B68632;
+		  i id = 1;
 		}
 	}
 	[t:snode,n:0x6d4963aa]
@@ -26595,6 +27509,12 @@
 		  x farguid = 0xD42E0F1A;
 		  i id = 4;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x64EC253A;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0x732ed69b]
 	{
@@ -26977,6 +27897,37 @@
 		  i id = 3;
 		}
 	}
+	[t:snode,n:0x74f29271]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x74F29271;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xCCFE0C3D;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x43CD2DAC;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xB4A4CD38;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x750e51c3]
 	{
 	  b bounds_camera = true;
@@ -27300,6 +28251,43 @@
 		{
 		  i fardoor = 7;
 		  x farguid = 0xFD3C57E8;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0x764cf382]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x764CF382;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x06587D9D;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xC63AB39B;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xCA0DAB72;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x40D32E8A;
 		  i id = 2;
 		}
 	}
@@ -29047,6 +30035,43 @@
 		  i id = 3;
 		}
 	}
+	[t:snode,n:0x7d6fe441]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x7D6FE441;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xDE21C802;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x2C05A21F;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x827A6E76;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x9AD32AC4;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x7d98e207]
 	{
 	  b bounds_camera = true;
@@ -30470,6 +31495,43 @@
 		  i id = 2;
 		}
 	}
+	[t:snode,n:0x827a6e76]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x827A6E76;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x5EB05399;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xA10839E7;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x8AA5D6AA;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x7D6FE441;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x82d0bbbf]
 	{
 	  b bounds_camera = true;
@@ -31035,6 +32097,43 @@
 		  i id = 3;
 		}
 	}
+	[t:snode,n:0x84801252]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x84801252;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x24AE511A;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x8E86C370;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xE6522837;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x2BA71540;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x84a9f42a]
 	{
 	  b bounds_camera = true;
@@ -31513,6 +32612,43 @@
 		  i fardoor = 3;
 		  x farguid = 0x2ABEF53E;
 		  i id = 1;
+		}
+	}
+	[t:snode,n:0x8711b9dc]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x8711B9DC;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xB4A4CD38;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x6B463CAA;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x43CD2DAC;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xE6522837;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0x87aa9f6c]
@@ -32306,6 +33442,80 @@
 		  i id = 5;
 		}
 	}
+	[t:snode,n:0x8aa5d6aa]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x8AA5D6AA;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x20B68632;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x24AE511A;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xFE658357;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x827A6E76;
+		  i id = 4;
+		}
+	}
+	[t:snode,n:0x8b06192e]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x8B06192E;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x1CA25898;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x40D32E8A;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x9AD32AC4;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x06587D9D;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x8b1adaf9]
 	{
 	  b bounds_camera = true;
@@ -33019,6 +34229,37 @@
 		  i id = 4;
 		}
 	}
+	[t:snode,n:0x8e86c370]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x8E86C370;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x84801252;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x0E46BFEC;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x368B3416;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x8f1dfc5e]
 	{
 	  b bounds_camera = true;
@@ -33213,6 +34454,43 @@
 		  i fardoor = 4;
 		  x farguid = 0xB543C98B;
 		  i id = 5;
+		}
+	}
+	[t:snode,n:0x8fe8cd05]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x8FE8CD05;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x5A296BE1;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x9AD32AC4;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x1CA25898;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xDE21C802;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0x8ffb67fb]
@@ -33479,6 +34757,43 @@
 		  i id = 4;
 		}
 	}
+	[t:snode,n:0x91ca993c]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x91CA993C;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x2C05A21F;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xB44FC42F;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x2BA71540;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xEE8D08EC;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x925111cc]
 	{
 	  b bounds_camera = true;
@@ -33612,6 +34927,43 @@
 		  i fardoor = 6;
 		  x farguid = 0x971F7169;
 		  i id = 5;
+		}
+	}
+	[t:snode,n:0x92d3bcb9]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x92D3BCB9;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xCA0DAB72;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x5C51FD16;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xC63AB39B;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x209D174B;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0x9319f3b9]
@@ -34995,6 +36347,43 @@
 		  i id = 5;
 		}
 	}
+	[t:snode,n:0x9ad32ac4]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x9AD32AC4;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x8FE8CD05;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xE358909E;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x7D6FE441;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x8B06192E;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0x9b510460]
 	{
 	  b bounds_camera = true;
@@ -35529,6 +36918,37 @@
 		  i id = 6;
 		}
 	}
+	[t:snode,n:0x9f368c0a]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0x9F368C0A;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xA61FD088;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xC73B43EC;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x115586C1;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0x9f71f2ae]
 	{
 	  b bounds_camera = true;
@@ -35993,6 +37413,43 @@
 		  i fardoor = 2;
 		  x farguid = 0xA758C072;
 		  i id = 4;
+		}
+	}
+	[t:snode,n:0xa10839e7]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xA10839E7;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x827A6E76;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x2BA71540;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x2C05A21F;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x24AE511A;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0xa1484a61]
@@ -37323,6 +38780,12 @@
 		  i fardoor = 1;
 		  x farguid = 0x2B69306C;
 		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x9F368C0A;
+		  i id = 1;
 		}
 	}
 	[t:snode,n:0xa758c072]
@@ -40672,6 +42135,74 @@
 		  i fardoor = 2;
 		  x farguid = 0x4E1DAD49;
 		  i id = 5;
+		}
+	}
+	[t:snode,n:0xb44fc42f]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xB44FC42F;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x91CA993C;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x2D3E37B4;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x0E46BFEC;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0xb4a4cd38]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xB4A4CD38;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xC94BB709;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x8711B9DC;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x2884255D;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x74F29271;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0xb4c1bf6e]
@@ -45071,6 +46602,43 @@
 		  i id = 1;
 		}
 	}
+	[t:snode,n:0xc63ab39b]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xC63AB39B;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x764CF382;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xF5CDB8DB;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x3519B46A;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x92D3BCB9;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0xc7298b77]
 	{
 	  b bounds_camera = true;
@@ -45106,6 +46674,37 @@
 		  i fardoor = 2;
 		  x farguid = 0xDCB16244;
 		  i id = 1;
+		}
+	}
+	[t:snode,n:0xc73b43ec]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xC73B43EC;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x9F368C0A;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x3AD28EC6;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xEAB7549E;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0xc75c6e27]
@@ -45769,6 +47368,43 @@
 		  i id = 2;
 		}
 	}
+	[t:snode,n:0xc94bb709]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xC94BB709;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x2DBF366F;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xB4A4CD38;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xCCFE0C3D;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xFE658357;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0xc977b92e]
 	{
 	  b bounds_camera = true;
@@ -45865,6 +47501,43 @@
 		  i fardoor = 7;
 		  x farguid = 0x8FAABEB7;
 		  i id = 5;
+		}
+	}
+	[t:snode,n:0xca0dab72]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xCA0DAB72;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xEAB7549E;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x92D3BCB9;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x3AD28EC6;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x764CF382;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0xca762b6d]
@@ -46293,6 +47966,37 @@
 		{
 		  i fardoor = 8;
 		  x farguid = 0x18523E40;
+		  i id = 4;
+		}
+	}
+	[t:snode,n:0xccfe0c3d]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xCCFE0C3D;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x64EC253A;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x74F29271;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xC94BB709;
 		  i id = 4;
 		}
 	}
@@ -48010,6 +49714,12 @@
 		  x farguid = 0x092D0DFD;
 		  i id = 3;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x2DBF366F;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0xd42f6851]
 	{
@@ -49594,6 +51304,12 @@
 		  x farguid = 0x5E688B63;
 		  i id = 3;
 		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x5EB05399;
+		  i id = 1;
+		}
 	}
 	[t:snode,n:0xdc28b931]
 	{
@@ -50171,6 +51887,43 @@
 		  i fardoor = 4;
 		  x farguid = 0x9E712B53;
 		  i id = 4;
+		}
+	}
+	[t:snode,n:0xde21c802]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xDE21C802;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x2553C3AE;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x7D6FE441;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x8FE8CD05;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x5EB05399;
+		  i id = 2;
 		}
 	}
 	[t:snode,n:0xde24cc79]
@@ -51253,6 +53006,43 @@
 		  i id = 4;
 		}
 	}
+	[t:snode,n:0xe358909e]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xE358909E;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x9AD32AC4;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xEE8D08EC;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x40D32E8A;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x2C05A21F;
+		  i id = 2;
+		}
+	}
 	[t:snode,n:0xe397ce9c]
 	{
 	  b bounds_camera = true;
@@ -51577,6 +53367,43 @@
 		  i fardoor = 7;
 		  x farguid = 0xAC0C6857;
 		  i id = 3;
+		}
+	}
+	[t:snode,n:0xe6522837]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xE6522837;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x2884255D;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x368B3416;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x8711B9DC;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x84801252;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0xe662300d]
@@ -52627,6 +54454,43 @@
 		  i id = 3;
 		}
 	}
+	[t:snode,n:0xeab7549e]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xEAB7549E;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x115586C1;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0xCA0DAB72;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x06587D9D;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0xC73B43EC;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0xeac65897]
 	{
 	  b bounds_camera = true;
@@ -53521,6 +55385,43 @@
 		  i id = 1;
 		}
 	}
+	[t:snode,n:0xee8d08ec]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xEE8D08EC;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xE358909E;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x2D3E37B4;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x91CA993C;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x3519B46A;
+		  i id = 4;
+		}
+	}
 	[t:snode,n:0xeeee836b]
 	{
 	  b bounds_camera = true;
@@ -54341,6 +56242,12 @@
 		  i fardoor = 1;
 		  x farguid = 0x9FCB148C;
 		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x60C455A1;
+		  i id = 1;
 		}
 	}
 	[t:snode,n:0xf23e61eb]
@@ -55231,6 +57138,37 @@
 		{
 		  i fardoor = 1;
 		  x farguid = 0xB998910D;
+		  i id = 2;
+		}
+	}
+	[t:snode,n:0xf5cdb8db]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xF5CDB8DB;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0xC63AB39B;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x5C51FD16;
+		  i id = 4;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0x1DF769B8;
 		  i id = 2;
 		}
 	}
@@ -57571,6 +59509,43 @@
 		  i fardoor = 5;
 		  x farguid = 0x9319F3B9;
 		  i id = 5;
+		}
+	}
+	[t:snode,n:0xfe658357]
+	{
+	  b bounds_camera = true;
+	  b camera_fade = false;
+	  x guid = 0xFE658357;
+	  x mesh_guid = 0x06200DF6;
+	  x nodelevel = 0xFFFFFFFF;
+	  x nodeobject = 0xFFFFFFFF;
+	  x nodesection = 0x00000001;
+	  b occludes_camera = true;
+	  b occludes_light = true;
+		texsetabbr = dgn08;
+		[door*]
+		{
+		  i fardoor = 1;
+		  x farguid = 0x60C455A1;
+		  i id = 3;
+		}
+		[door*]
+		{
+		  i fardoor = 3;
+		  x farguid = 0x2884255D;
+		  i id = 1;
+		}
+		[door*]
+		{
+		  i fardoor = 4;
+		  x farguid = 0xC94BB709;
+		  i id = 2;
+		}
+		[door*]
+		{
+		  i fardoor = 2;
+		  x farguid = 0x8AA5D6AA;
+		  i id = 4;
 		}
 	}
 	[t:snode,n:0xfe92fc81]

@@ -144,13 +144,6 @@
 	  p position = -14.4813,-13.2722,-33.2958,0xd3434419;
 	}
 }
-[t:use_point,n:0x0620029e]
-{
-	[placement]
-	{
-	  p position = -3.14237,0,2.79711,0x27b44e96;
-	}
-}
 [t:trigger_change_mood_box,n:0x062000ab]
 {
 	[common]
@@ -178,180 +171,6 @@
 	{
 	  q orientation = 0,0.999941,0,-0.010908;
 	  p position = 0.932323,-1.48822,-2.12692,0x9ffcf0ff;
-	}
-}
-[t:trigger_change_mood_box,n:0x06200460]
-{
-	[common]
-	{
-		[instance_triggers]
-		{
-			[*]
-			{
-				action* = mood_change("map_expansion_a7_r2_cliffcity");
-			  b can_self_destruct = true;
-				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
-			  f delay = 0.000000;
-			  b flip_flop = false;
-			  b multi_player = true;
-			  b no_trig_bits = false;
-				occupants_group = ;
-			  f reset_duration = 0.000000;
-			  b single_player = true;
-			  b single_shot = false;
-			  b start_active = true;
-			}
-		}
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0109085,0,0.999941;
-	  p position = 0.663332,-5.92346,3.11156,0x2f5fcf17;
-	}
-}
-[t:trigger_change_mood_box,n:0x062004f4]
-{
-	[common]
-	{
-		[instance_triggers]
-		{
-			[*]
-			{
-				action* = mood_change("map_expansion_a7_r2_cliffbeach");
-			  b can_self_destruct = true;
-				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
-			  f delay = 0.000000;
-			  b flip_flop = false;
-			  b multi_player = true;
-			  b no_trig_bits = false;
-				occupants_group = ;
-			  f reset_duration = 0.000000;
-			  b single_player = true;
-			  b single_shot = false;
-			  b start_active = true;
-			}
-		}
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0109076,0,0.999941;
-	  p position = 0.481902,-5.9444,4.22225,0x2f5fcf17;
-	}
-}
-[t:trigger_change_mood_box,n:0x06200459]
-{
-	[common]
-	{
-		[instance_triggers]
-		{
-			[*]
-			{
-				action* = mood_change("map_expansion_a7_r2_cliffbeach");
-			  b can_self_destruct = true;
-				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
-			  f delay = 0.000000;
-			  b flip_flop = false;
-			  b multi_player = true;
-			  b no_trig_bits = false;
-				occupants_group = ;
-			  f reset_duration = 0.000000;
-			  b single_player = true;
-			  b single_shot = false;
-			  b start_active = true;
-			}
-		}
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0109078,0,0.999941;
-	  p position = 0.162477,-5.98125,4.09289,0xc8a73f02;
-	}
-}
-[t:trigger_change_mood_box,n:0x0620045f]
-{
-	[common]
-	{
-		[instance_triggers]
-		{
-			[*]
-			{
-				action* = mood_change("map_expansion_a7_r2_cliffcity");
-			  b can_self_destruct = true;
-				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
-			  f delay = 0.000000;
-			  b flip_flop = false;
-			  b multi_player = true;
-			  b no_trig_bits = false;
-				occupants_group = ;
-			  f reset_duration = 0.000000;
-			  b single_player = true;
-			  b single_shot = false;
-			  b start_active = true;
-			}
-		}
-	}
-	[placement]
-	{
-	  q orientation = 0,0.0109085,0,0.999941;
-	  p position = 1.03654,-5.88912,2.9104,0xc8a73f02;
-	}
-}
-[t:trigger_change_mood_box,n:0x06200454]
-{
-	[common]
-	{
-		[instance_triggers]
-		{
-			[*]
-			{
-				action* = mood_change("map_expansion_a7_r2_cliffcity");
-			  b can_self_destruct = true;
-				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
-			  f delay = 0.000000;
-			  b flip_flop = false;
-			  b multi_player = true;
-			  b no_trig_bits = false;
-				occupants_group = ;
-			  f reset_duration = 0.000000;
-			  b single_player = true;
-			  b single_shot = false;
-			  b start_active = true;
-			}
-		}
-	}
-	[placement]
-	{
-	  q orientation = 0,0.714778,0,0.699351;
-	  p position = -3.15547,0,0.00729752,0xd82f9826;
-	}
-}
-[t:trigger_change_mood_box,n:0x06200455]
-{
-	[common]
-	{
-		[instance_triggers]
-		{
-			[*]
-			{
-				action* = mood_change("map_expansion_a7_r2_cliffbeach");
-			  b can_self_destruct = true;
-				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
-			  f delay = 0.000000;
-			  b flip_flop = false;
-			  b multi_player = true;
-			  b no_trig_bits = false;
-				occupants_group = ;
-			  f reset_duration = 0.000000;
-			  b single_player = true;
-			  b single_shot = false;
-			  b start_active = true;
-			}
-		}
-	}
-	[placement]
-	{
-	  q orientation = 0,0.714778,0,0.699352;
-	  p position = -1.95667,0,0.0621929,0xd82f9826;
 	}
 }
 [t:trigger_generic,n:0x062002a3]
@@ -521,6 +340,13 @@
 	  p position = 0.0890121,0.0821915,0.569778,0xb31c59bb;
 	}
 }
+[t:use_point,n:0x0620029e]
+{
+	[placement]
+	{
+	  p position = -3.14237,0,2.79711,0x27b44e96;
+	}
+}
 [t:blocking_object,n:0x0620071e]
 {
 	[aspect]
@@ -532,11 +358,178 @@
 	  p position = -0.526231,-6,-1.67768,0x77eb533f;
 	}
 }
-[t:use_point,n:0x062002ae]
+[t:trigger_change_mood_box,n:0x06200454]
 {
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = mood_change("map_expansion_a7_r2_cliffcity");
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
 	[placement]
 	{
-	  p position = 2.40515,-1,-1.81781,0x1a471165;
+	  q orientation = 0,0.714778,0,0.699351;
+	  p position = -3.15547,0,0.00729752,0xd82f9826;
+	}
+}
+[t:trigger_change_mood_box,n:0x06200455]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = mood_change("map_expansion_a7_r2_cliffbeach");
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.714778,0,0.699352;
+	  p position = -1.95667,0,0.0621929,0xd82f9826;
+	}
+}
+[t:trigger_change_mood_box,n:0x06200459]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = mood_change("map_expansion_a7_r2_cliffbeach");
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0109078,0,0.999941;
+	  p position = 0.162477,-5.98125,4.09289,0xc8a73f02;
+	}
+}
+[t:trigger_change_mood_box,n:0x0620045f]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = mood_change("map_expansion_a7_r2_cliffcity");
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0109085,0,0.999941;
+	  p position = 1.03654,-5.88912,2.9104,0xc8a73f02;
+	}
+}
+[t:trigger_change_mood_box,n:0x06200460]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = mood_change("map_expansion_a7_r2_cliffcity");
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0109085,0,0.999941;
+	  p position = 0.663332,-5.92346,3.11156,0x2f5fcf17;
+	}
+}
+[t:trigger_change_mood_box,n:0x062004f4]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = mood_change("map_expansion_a7_r2_cliffbeach");
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,1.000000,0.500000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.0109076,0,0.999941;
+	  p position = 0.481902,-5.9444,4.22225,0x2f5fcf17;
 	}
 }
 [t:trigger_change_mood_box,n:0x062000c0]
@@ -660,6 +653,13 @@
 	{
 	  q orientation = 0,0.714778,0,0.699352;
 	  p position = -2.71573,0,0.733622,0x4f1767b2;
+	}
+}
+[t:use_point,n:0x062002ae]
+{
+	[placement]
+	{
+	  p position = 2.40515,-1,-1.81781,0x1a471165;
 	}
 }
 [t:use_point,n:0x062002a1]
