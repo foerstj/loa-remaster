@@ -3959,9 +3959,32 @@
 		{
 		}
 	}
-	[t:start_group,n:default]
+	[t:start_group,n:b4kreth]
 	{
 	  b default = true;
+		description = "";
+	  b dev_only = false;
+	  i id = 1698412;
+		screen_name = "Before Kreth";
+		[start_position]
+		{
+		  i id = 1;
+			position = -7.223019,4.448266,3.755562,0xFF2FD78E;
+			[camera]
+			{
+			  f azimuth = 0.500000;
+			  f distance = 20.000000;
+			  f orbit = 0.000000;
+				position = 0.000000,0.000000,0.000000,0xDAEE500F;
+			}
+		}
+		[world_levels]
+		{
+		}
+	}
+	[t:start_group,n:default]
+	{
+	  b default = false;
 		description = "Arhok";
 	  b dev_only = false;
 	  i id = 1;
